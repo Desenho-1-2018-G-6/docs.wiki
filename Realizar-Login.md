@@ -33,10 +33,10 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-|   Ator(es) Principal(ais)  | Usuário e Cliente     |
+|   Ator(es) Principal(ais)  | Usuário |
 
 # 3. Pré-Condições
- <p align="justify"> &emsp;&emsp;O usuário e/ou cliente deve acessar a plataforma <i>online</i> (<i>website</i>) e já ter realizado o cadastro ([UC01](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro)).</p>
+ <p align="justify"> &emsp;&emsp;O usuário e/ou   deve acessar a plataforma <i>online</i> (<i>website</i>) e já ter realizado o cadastro ([UC01](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro)).</p>
 
 # 4. Fluxo Básico
 ## FB01 - Realizar <i>login</i> diretamente
@@ -53,14 +53,14 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-| P01 | O cliente acessa a plataforma |
-| P02 | O cliente insere os produtos que deseja comprar no carrinho |
-| P03 | O cliente acessa o carrinho |
-| P04 | O cliente conclui a compra |
+| P01 | O usuário acessa a plataforma |
+| P02 | O usuário insere os produtos que deseja comprar no carrinho |
+| P03 | O usuário acessa o carrinho |
+| P04 | O usuário conclui a compra |
 | P05 | O sistema exige o login para a conclusão da compra |
-| P06 | O cliente clica na opção de login |
-| P07 | O cliente preenche os dados nos campos indicados |
-| P08 | O cliente seleciona o botão de confirmação |
+| P06 | O usuário clica na opção de login |
+| P07 | O usuário preenche os dados nos campos indicados |
+| P08 | O usuário seleciona o botão de confirmação |
 | P09 | O sistema valida os campos digitados |
 
 # 5. Fluxo Alternativo
@@ -72,12 +72,12 @@
 
 | Passo | Descrição | Referência |
 |:----:|:----:|:----------------:|
-| P01 | O usuário ou cliente clica no botão de login |  FB01 - P02 ou FB02 - P06|
-| P02 | O usuário ou cliente preenche um campo incorretamente | FB01 - P03 ou FB02 - P07 |
+| P01 | O usuário ou usuário clica no botão de login |  FB01 - P02 ou FB02 - P06|
+| P02 | O usuário ou usuário preenche um campo incorretamente | FB01 - P03 ou FB02 - P07 |
 | P03 | O sistema apresenta uma mensagem de erro ao usuário | - |
 
 # 7. Pós-Condição
-<p align="justify"> &emsp;&emsp;O cliente e/ou usuário está permitido para concluir a compra e navegar por completo no <i>site</i>.</p>
+<p align="justify"> &emsp;&emsp;O usuário e/ou usuário está permitido para concluir a compra e navegar por completo no <i>site</i>.</p>
 
 # 8. Regras de negócio
 
