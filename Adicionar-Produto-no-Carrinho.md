@@ -16,10 +16,13 @@
 
 >[4. Fluxo Básico](#4-fluxo-básico)
     > * [4.1. FB01 - Adiciona produtos realizando busca](#41-fb01---adiciona-produtos-realizando-busca)
+
 >[5. Fluxo Alternativo](#5-fluxo-alternativo)
     > * [5.1. FA01 - Adiciona produto sem realizar busca](#51-fa01---adiciona-produto-sem-realizar-busca)
+
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
     > * [6.1 FE01 - Produto indisponível](#61-fe01---produto-indisponível)
+    
 >[7. Pós-Condições](#7-pós-condição)
 
 >[8. Regras de Negócio](#8-regras-de-negócio)
