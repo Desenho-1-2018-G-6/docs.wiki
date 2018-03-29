@@ -32,7 +32,7 @@
 ## [UC05 - Cadastrar Categoria de Produto]()
 ## [UC06 - Adicionar Produto no Carrinho]()
 ## [UC07 - Editar Preços de Produto]()
-## [UC08 - Buscar Produto]()
+## [UC08 - Buscar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto)
 ## [UC09 - Visualizar Produto]()
 ## [UC10 - Visualizar Status do Produto]()
 ## [UC11 - Visualizar Informações do Produto]()
