@@ -28,7 +28,7 @@
 ## [UC01 - Realizar Cadastro]()
 ## [UC02 - Realizar Login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login)
 ## [UC03 - Cadastrar Produto]()
-## [UC04 - Editar Dados Cadastrais]()
+## [UC04 - Editar Dados Cadastrais](https://github.com/Desenho-1-2018-G-6/docs/wiki/Editar-Dados-Cadastrais)
 ## [UC05 - Cadastrar Categoria de Produto]()
 ## [UC06 - Adicionar Produto no Carrinho]()
 ## [UC07 - Editar Preços de Produto]()

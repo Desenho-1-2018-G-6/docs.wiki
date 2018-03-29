@@ -77,7 +77,7 @@
 | P03 | O sistema apresenta uma mensagem de erro ao usuário | - |
 
 # 7. Pós-Condição
-<p align="justify"> &emsp;&emsp;O cliente e/ou usuário está permitido para concluir a compra e navegar por completo no _site_.</p>
+<p align="justify"> &emsp;&emsp;O cliente e/ou usuário está permitido para concluir a compra e navegar por completo no <i>site</i>.</p>
 
 # 8. Regras de negócio
 
