@@ -3,6 +3,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 28/03/2018 | 1.0 | Adicionando estrutura do documento e preenchendo por completo | Guilherme Lacerda e Guilherme Augusto |
+| 29/03/2018 | 1.1 | Conserta erro de markdown com relação a escrita em HTML | Guilherme Lacerda e Guilherme Augusto |
 
 ***
 
@@ -38,7 +39,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp;O usuário deverá ter acessado o <i>site</i> e já ter [adicionado um produto ao carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho)</p>
+&emsp;&emsp;O usuário deverá ter acessado o <i>site</i> e já ter [adicionado um produto ao carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho)
 
 
 # 4. Fluxo Básico

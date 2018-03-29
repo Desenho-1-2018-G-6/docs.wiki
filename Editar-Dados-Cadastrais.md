@@ -3,6 +3,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 28/03/2018 | 1.0 | Adicionando estrutura do documento e preenchendo por completo | Guilherme Lacerda e Guilherme Augusto |
+| 29/03/2018 | 1.1 | Conserta erro de markdown com relação a escrita em HTML | Guilherme Lacerda e Guilherme Augusto |
 
 ***
 
@@ -38,7 +39,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp;O usuário precisa acessar a plataforma e ter [realizado o <i>login</i>](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login).</p>
+&emsp;&emsp;O usuário precisa acessar a plataforma e ter [realizado o <i>login</i>](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login).  
 
 # 4. Fluxo Básico
 
@@ -69,4 +70,4 @@
 
 # 8. Regras de negócio
 
- <p align="justify"> &emsp;&emsp;Aplicam-se as mesmas regras de negócio do [Realizar Cadastro](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro) e [Realizar Login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login).</p>
+&emsp;&emsp;Aplicam-se as mesmas regras de negócio do [Realizar Cadastro](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro) e [Realizar Login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login).
