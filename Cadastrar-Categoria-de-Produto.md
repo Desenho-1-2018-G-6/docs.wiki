@@ -20,6 +20,8 @@
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
 
+> * [6.1 FE01 - Categoria já existente](#61-fe01---categoria-já-existente)
+
 >[7. Pós-Condições](#7-pós-condição)
 
 >[8. Regras de Negócio](#8-regras-de-negócio)
@@ -38,7 +40,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto).</p>
+&emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto).
 
 # 4. Fluxo Básico
 
@@ -73,4 +75,4 @@ Não se aplica.
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:----:|:----------------:|
-|   RN01   |    É necessário que a categoria seja nova para a realização do cadastro, caso já exista será retornado uma mensagem de erro informando a cópia   |                  |
+|   RN01   |    É necessário que a categoria seja nova para a realização do cadastro, caso já exista será retornado uma mensagem de erro informando a cópia   |        FE01 - P05         |

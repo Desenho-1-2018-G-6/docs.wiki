@@ -19,7 +19,8 @@
 >[5. Fluxo Alternativo](#5-fluxo-alternativo)
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
-    > * [6.1. FE01 - Erro na inserção do estoque](#61-fe01---erro-na-inserção-do-estoque)
+
+> * [6.1. FE01 - Erro na inserção do estoque](#61-fe01---erro-na-inserção-do-estoque)
 
 >[7. Pós-Condições](#7-pós-condição)
 
@@ -39,7 +40,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto). Outra condição é que o produto e a categoria já existam dentro da base de dados do aplicação. </p>
+&emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto). Outra condição é que o produto e a categoria já existam dentro da base de dados do aplicação.
 
 # 4. Fluxo Básico
 
@@ -69,7 +70,7 @@ Não se aplica.
 |   P06   |   O administrador recebe uma mensagem informando que o valor inserido para atualização é inválido |
 
 # 7. Pós-Condição
- <p align="justify"> &emsp;&emsp; Ao final da atualização, o estoque dos produtos atualizados serão repostos para os clientes conseguirem [adicionar os produtos ao carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho). </p>
+&emsp;&emsp; Ao final da atualização, o estoque dos produtos atualizados serão repostos para os clientes conseguirem [adicionar os produtos ao carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho).
 
 # 8. Regras de negócio
 

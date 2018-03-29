@@ -15,13 +15,16 @@
 >[3. Pré-Condições](#3-pré-condições)
 
 >[4. Fluxo Básico](#4-fluxo-básico)
-    > * [4.1. FB01 - Adiciona produtos realizando busca](#41-fb01---adiciona-produtos-realizando-busca)
+
+> * [4.1. FB01 - Adiciona produtos realizando busca](#41-fb01---adiciona-produtos-realizando-busca)
 
 >[5. Fluxo Alternativo](#5-fluxo-alternativo)
-    > * [5.1. FA01 - Adiciona produto sem realizar busca](#51-fa01---adiciona-produto-sem-realizar-busca)
+
+> * [5.1. FA01 - Adiciona produto sem realizar busca](#51-fa01---adiciona-produto-sem-realizar-busca)
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
-    > * [6.1 FE01 - Produto indisponível](#61-fe01---produto-indisponível)
+
+> * [6.1 FE01 - Produto indisponível](#61-fe01---produto-indisponível)
 
 >[7. Pós-Condições](#7-pós-condição)
 
@@ -30,7 +33,7 @@
 ***
 
 # 1. Descrição
- <p align="justify"> &emsp;&emsp; Este caso de uso representa a opção do usuário normal e o usuário cadastrado adicionar produtos ao carrinho virtual de compras do site, podendo no fim [realizar a compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra) dos itens contidos dentro dele. </p>
+&emsp;&emsp; Este caso de uso representa a opção do usuário normal e o usuário cadastrado adicionar produtos ao carrinho virtual de compras do site, podendo no fim [realizar a compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra) dos itens contidos dentro dele.
 
 # 2. Atores
 
@@ -76,7 +79,6 @@
  <p align="justify"> &emsp;&emsp; O usuário consegue adicionar o item desejado ao carrinho de compras. </p>
 
 # 8. Regras de negócio
-
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:----:|:----:|

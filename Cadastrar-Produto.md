@@ -19,8 +19,10 @@
 >[5. Fluxo Alternativo](#5-fluxo-alternativo)
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
-    > * [6.1. FE01 - Produto já existente](#61-fe01---produto-já-existente)
-    > * [6.2. FE02 - Informações incompletas do produto](#62-fe02---informações-incompletas-do-produto)
+
+> * [6.1. FE01 - Produto já existente](#61-fe01---produto-já-existente)
+
+> * [6.2. FE02 - Informações incompletas do produto](#62-fe02---informações-incompletas-do-produto)
 
 >[7. Pós-Condições](#7-pós-condição)
 
@@ -39,7 +41,7 @@
 |   Ator secundário  |   Sistema         |
 
 # 3. Pré-Condições
-    <p align="justify"> &emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto). Outra pré-condição é que a categoria do produto exista dentro da base de dados da plataforma. </p>
+&emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto). Outra pré-condição é que a categoria do produto exista dentro da base de dados da plataforma.
 
 # 4. Fluxo Básico
 
