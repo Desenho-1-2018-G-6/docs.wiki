@@ -3,6 +3,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 28/03/2018 | 1.0 | Estrututando o projeto e criando a Introdução | Guilherme Lacerda e Guilherme Augusto |
+| 29/03/2018 | 1.1 | Adicionando links dos casos de uso | Guilherme Lacerda e Guilherme Augusto |
 
 ***
 
@@ -27,19 +28,19 @@
 
 ## [UC01 - Realizar Cadastro](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro)
 ## [UC02 - Realizar Login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login)
-## [UC03 - Cadastrar Produto]()
+## [UC03 - Cadastrar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produto)
 ## [UC04 - Editar Dados Cadastrais](https://github.com/Desenho-1-2018-G-6/docs/wiki/Editar-Dados-Cadastrais)
-## [UC05 - Cadastrar Categoria de Produto]()
+## [UC05 - Cadastrar Categoria de Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto)
 ## [UC06 - Adicionar Produto no Carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho)
-## [UC07 - Editar Preços de Produto]()
+## [UC07 - Alterar Preços de Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Alterar-Precos-de-Produto)
 ## [UC08 - Buscar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto)
 ## [UC09 - Visualizar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Produto)
-## [UC10 - Realizar Compra]()
-## [UC11 - Atualizar Estoque]()
-## [UC12 - Consultar Pedido]()
+## [UC10 - Realizar Compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra)
+## [UC11 - Atualizar Estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque)
+## [UC12 - Consultar Pedidos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Consultar-Pedidos)
 ## [UC13 - Visualizar Carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Carrinho)
 ## [UC14 - Retirar Produto do Carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Retirar-Produto-do-Carrinho)
-## [UC15 - Realizar Pagamento]()
-## [UC16 - Montar Setup]()
+## [UC15 - Realizar Pagamento](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Pagamento)
+## [UC16 - Montar Setup](https://github.com/Desenho-1-2018-G-6/docs/wiki/Montar-Setup)
 
 # 4. Referências
