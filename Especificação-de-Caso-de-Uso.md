@@ -25,7 +25,7 @@
 
 # 3. Especificação de Casos de Uso
 
-## [UC01 - Realizar Cadastro]()
+## [UC01 - Realizar Cadastro](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro)
 ## [UC02 - Realizar Login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login)
 ## [UC03 - Cadastrar Produto]()
 ## [UC04 - Editar Dados Cadastrais](https://github.com/Desenho-1-2018-G-6/docs/wiki/Editar-Dados-Cadastrais)
@@ -33,7 +33,7 @@
 ## [UC06 - Adicionar Produto no Carrinho]()
 ## [UC07 - Editar Preços de Produto]()
 ## [UC08 - Buscar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto)
-## [UC09 - Visualizar Produto]()
+## [UC09 - Visualizar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Produto)
 ## [UC10 - Visualizar Status do Produto]()
 ## [UC11 - Visualizar Informações do Produto]()
 ## [UC12 - Realizar Compra]()
