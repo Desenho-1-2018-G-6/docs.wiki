@@ -27,7 +27,7 @@
 ***
 
 # 1. Descrição
-<p align="justify"> &emsp;&emsp;Permite com que o usuário realize o login. Nesse processo é solicitado o e-mail e a senha correspondente com o cadastro realizado, no UC01. A questão da realização do login dá-se apenas pela verificação das informações no banco de dados.</p>
+&emsp;&emsp;Permite com que o usuário realize o login. Nesse processo é solicitado o e-mail e a senha correspondente com o [cadastro realizado](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro). A questão da realização do login dá-se apenas pela verificação das informações no banco de dados.
 
 # 2. Atores
 
@@ -36,7 +36,7 @@
 |   Ator(es) Principal(ais)  | Usuário |
 
 # 3. Pré-Condições
- <p align="justify"> &emsp;&emsp;O usuário e/ou   deve acessar a plataforma <i>online</i> (<i>website</i>) e já ter realizado o cadastro ([UC01](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro)).</p>
+&emsp;&emsp;O usuário e/ou   deve acessar a plataforma <i>online</i> (<i>website</i>) e já ter [realizado o cadastro](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro).
 
 # 4. Fluxo Básico
 ## FB01 - Realizar <i>login</i> diretamente
@@ -66,7 +66,6 @@
 # 5. Fluxo Alternativo
 
  <p align="justify"> &emsp;&emsp;Não se aplica.</p>
-
 
 # 6. Fluxo de Exceção
 
