@@ -22,7 +22,7 @@
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
     > * [6.1 FE01 - Produto indisponível](#61-fe01---produto-indisponível)
-    
+
 >[7. Pós-Condições](#7-pós-condição)
 
 >[8. Regras de Negócio](#8-regras-de-negócio)
