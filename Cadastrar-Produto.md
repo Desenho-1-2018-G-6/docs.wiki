@@ -83,10 +83,9 @@ Não se aplica.
 # 7. Pós-Condição
  <p align="justify"> &emsp;&emsp; O novo produto será cadastrado e estará disponível na loja virtual. </p>
 
-
 # 8. Regras de negócio
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:----:|:----------------:|
-|   RN01   |  É necessário que o produto seja novo para a realização do cadastro, caso exista será retornado uma mensagem de erro informando a copia   |   FE01 - P06    |
+|   RN01   |  É necessário que o produto seja novo para a realização do cadastro, caso já exista será retornado uma mensagem de erro informando a cópia   |   FE01 - P06    |
 |   RN02   |  É necessário que a listagem de informações de um produto, em seu cadastro, esteja completa, para assim validar o acréscimo de um novo produto    |     FE02 - P06     |
