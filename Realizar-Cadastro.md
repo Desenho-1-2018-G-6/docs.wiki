@@ -15,18 +15,18 @@
 >[3. Pré-Condições](#3-pré-condições)
 
 >[4. Fluxo Básico](#4-fluxo-básico)
-    > * [4.1. FB01 - Realizar o cadastro antes da compra](#41-fb01-realizar-o-cadastro-antes-da-compra)
-    > * [4.2. FB02 - Realizar o cadastro no momento da compra](#42-fb02-realizar-o-cadastro-no-momento-da-compra)
+    > * [4.1. FB01 - Realizar o cadastro antes da compra](#41-fb01-realizar-o-cadastro-antes-da-compra)   
+    > * [4.2. FB02 - Realizar o cadastro no momento da compra](#42-fb02-realizar-o-cadastro-no-momento-da-compra)    
 
 >[5. Fluxo Alternativo](#5-fluxo-alternativo)
 
 >[6. Fluxo de Exceção](#6-fluxo-de-exceção)
-    > * [6.1. FE01 - E-mail inválido](#61-e-mail-inválido)
-    > * [6.2. FE02 - Nome inválido](#62-nome-inválido)
-    > * [6.3. FE03 - CPF inválido](#63-cpf-inválido)
-    > * [6.4. FE04 - Telefone inválido](#64-telefone-inválido)
-    > * [6.5. FE05 - Senha inválida](#65-senha-inválida)
-    > * [6.6. FE06 - Confirmação de senha incorreta ](#66-confirmação-de-senha-incorreta)
+    > * [6.1. FE01 - E-mail inválido](#61-e-mail-inválido)   
+    > * [6.2. FE02 - Nome inválido](#62-nome-inválido)    
+    > * [6.3. FE03 - CPF inválido](#63-cpf-inválido)     
+    > * [6.4. FE04 - Telefone inválido](#64-telefone-inválido)    
+    > * [6.5. FE05 - Senha inválida](#65-senha-inválida)     
+    > * [6.6. FE06 - Confirmação de senha incorreta ](#66-confirmação-de-senha-incorreta)    
 
 >[7. Pós-Condições](#7-pós-condição)
 
@@ -46,7 +46,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto). </p>
+<p align="justify"> &emsp;&emsp; O usuário deve acessar a plataforma online (website) como um administrador, para obter privilégios para [atualizar estoque](https://github.com/Desenho-1-2018-G-6/docs/wiki/Atualizar-Estoque), [cadastrar produtos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Produtos) e [cadastrar categoria de um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto).
 
 # 4. Fluxo Básico
 
