@@ -38,7 +38,7 @@
 | Ator secundário | Sistema |
 
 # 3. Pré-Condições
-O usuário deve entrar na plataforma <i>online</i> <i>(website)</i>, estar ter [realizado o login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login) e ter [adicionado um ou mais produtos no carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho).
+&emsp;&emsp; O usuário deve entrar na plataforma <i>online</i> <i>(website)</i>, estar ter [realizado o login](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Login) e ter [adicionado um ou mais produtos no carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho).
 
 # 4. Fluxo Básico
 
