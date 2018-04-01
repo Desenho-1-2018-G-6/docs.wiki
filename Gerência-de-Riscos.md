@@ -23,7 +23,8 @@
 
 <p align="justify"> Para categorizar os riscos será utilizado a EAR a seguir.
 
-Imagem da EAR(A ser Feita).
+![EAR](https://raw.githubusercontent.com/wiki/Desenho-1-2018-G-6/docs/EARPreview.png)
+[EAR](https://raw.githubusercontent.com/wiki/Desenho-1-2018-G-6/docs/EARPreview.png)
 
 # 6. Identificação dos riscos
 
