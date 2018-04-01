@@ -1,3 +1,7 @@
+|    Data    | Versão |                                         Modificação                                        |                Autor                |
+|:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
+| 22/03/2018 | 1.0 | Escrevendo riscos do projeto | Thalisson Barreto de Melo Silva |
+
 # Riscos do Projeto
 
 Este docuemnto contém os riscos levantados no projeto.
