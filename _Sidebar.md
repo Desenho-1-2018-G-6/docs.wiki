@@ -1,4 +1,5 @@
 ## Gerenciamento de Projeto
+* [Plano de gerência e configuração de softare](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de--ger%C3%AAncia-e-configura%C3%A7%C3%A3o-de-software)
 
 ## Artefatos de Desenvolvimento
 
