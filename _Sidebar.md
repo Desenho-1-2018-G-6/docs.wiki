@@ -10,7 +10,6 @@
 * [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos)
   * [Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)
   * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)
-  * [RichPicture](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Richpicture)
 
 * [Plano de Priorização de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Priorizacao-de-Requisitos)
   * [MoSCoW](https://github.com/Desenho-1-2018-G-6/docs/wiki/Priorizacao-de-Requisitos-MoSCoW)
