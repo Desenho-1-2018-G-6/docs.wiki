@@ -5,6 +5,7 @@
 | 28/03/2018 | 1.0 | Estrututando o projeto e criando a Introdução | Guilherme Lacerda e Guilherme Augusto |
 | 29/03/2018 | 1.1 | Adicionando links dos casos de uso | Guilherme Lacerda e Guilherme Augusto |
 | 29/03/2018 | 1.2 | Muda o modo de apresentação das opções das especifcações dos casos de uso | Guilherme Lacerda e Guilherme Augusto |
+| 02/04/2018 | 1.3 | Adiciona um novo caso de uso | Guilherme Lacerda e Guilherme Augusto |
 
 ***
 
@@ -43,5 +44,6 @@
 * [UC14 - Retirar Produto do Carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Retirar-Produto-do-Carrinho)
 * [UC15 - Realizar Pagamento](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Pagamento)
 * [UC16 - Montar Setup](https://github.com/Desenho-1-2018-G-6/docs/wiki/Montar-Setup)
+* [UC17 - Navegar Pelo Feed de Conteúdo](https://github.com/Desenho-1-2018-G-6/docs/wiki/Navegar-Feed-de-Conteudo)
 
 # 4. Referências
