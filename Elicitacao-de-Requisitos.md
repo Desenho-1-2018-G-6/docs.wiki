@@ -56,34 +56,33 @@
 
 | Número | Requisito | Técnica |
 |:------:|:---------:|:-------:|
-| 1 | O usuário deve ser capaz de se registrar no site | Observação Participativa |
-| 2 | O usuário, como cliente, deve ser capaz de logar no site | Observação Participativa |
-| 3 | O usuário deve está de acordo com a política de privacidade | Observação Participativa |
-| 4 | O usuário deve ser capaz de visualizar os produtos ||
-| 5 | O usuário deve ser capaz de visualizar cada categoria separadamente ||
-| 6 | O usuário deve ser capaz de acessar o feed de conteúdo ||
-| 7 | O usuário deve ser capaz de visualizar as informações do produto||
-| 8 | O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria ||
-| 9 | O usuário deve ser capaz de adicionar produtos ao carrinho ||
-| 10 | O usuário deve ser capaz de alterar as quantidades do produto no carrinho ||
-| 11 | O usuário deve ser capaz de excluir produtos do carrinho ||
-| 12 | O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho ||
-| 13 | O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone ||
-| 14 | O usuário, como cliente, deve ser capaz de consultar os seus pedidos ||
-| 15 | O usuário deve ser capaz de montar o setup à sua escolha ||
-| 16 | O usuário, como administrador, deve ser capaz de cadastrar os produtos com todas suas informações ||
-| 17 | O usuário, como administrador, deve ser capaz de cadastrar categorias de produto ||
-| 18 |||
-||||
-||||
-||||
-||||
-| |||
-||||
-||||
-||||
-||||
-
+| 1 | O usuário deve ser capaz de se registrar no site | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 2 | O usuário, como cliente, deve ser capaz de logar no site | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 3 | O usuário deve está de acordo com a política de privacidade | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 4 | O usuário deve ser capaz de visualizar os produtos | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 5 | O usuário deve ser capaz de visualizar cada categoria separadamente | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 6 | O usuário deve ser capaz de acessar o feed de conteúdo | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) |
+| 7 | O usuário deve ser capaz de visualizar as informações do produto|[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 8 | O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 9 | O usuário deve ser capaz de adicionar produtos ao carrinho |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 10 | O usuário deve ser capaz de alterar as quantidades do produto no carrinho |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 11 | O usuário deve ser capaz de excluir produtos do carrinho |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 12 | O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 13 | O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 14 | O usuário, como cliente, deve ser capaz de consultar os seus pedidos |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 15 | O usuário deve ser capaz de montar o setup à sua escolha |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 16 | O usuário, como administrador, deve ser capaz de cadastrar os produtos com todas suas informações |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 17 | O usuário, como administrador, deve ser capaz de cadastrar categorias de produto |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 18 | O usuário, como administrador, deve ser capaz de alterar os preços dos produtos |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 19 | O usuário, como cliente, deve ser capaz de alterar os dados cadastrais |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 20 | O usuário, como administrador, deve ser capaz de atualizar estoque de determinado produto |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 21 | O sistema deve ser capaz de armazenar os dados cadastrais de todos usuários | [Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 22 | O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)|
+| 23 | O produto deve possuir nome, especificação, preço, quantidade em estoque e categoria |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa) e [Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 24 | O sistema deve ser capaz de mostrar conteúdos em destaque na página inicial |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 25 | O usuário, como administrador, deve ser capaz de alterar as informações de um produto |[Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm)|
+| 26 | O sistema deve ser capaz de filtrar os produtos por nome ou por categoria | [Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm) |
+| 27 | O sistema deve ser capaz de notificar os administradores quando produto está com falta de estoque | [Brainstorm](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Brainstorm) |
 
 # 5. Referências
 
