@@ -15,7 +15,7 @@
   * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)
 
 
-* [Plano de Priorização de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Priorizacao-de-Requisitos)
+* Técnica de Priorização de Requisitos
   * [MoSCoW](https://github.com/Desenho-1-2018-G-6/docs/wiki/Priorizacao-de-Requisitos-MoSCoW)
 
 ## Modelagem
