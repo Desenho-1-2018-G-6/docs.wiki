@@ -1,6 +1,8 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 03/04/2018 | 1.0 | Incializa o documento com a estrutura básica e completa | Guilherme Lacerda e Guilherme Augusto |
+| 03/04/2018 | 1.0 | Inicializa o documento com a estrutura básica e completa | Guilherme Lacerda e Guilherme Augusto |
+| 03/04/2018 | 1.1 | Mudança na estrutura e adição dos requisitos elicitados | Guilherme Lacerda e Guilherme Augusto |
+
 
 # Sumário
 
@@ -10,7 +12,9 @@
 
 >[3. Técnicas de Elicitação](#3-técnicas-de-elicitação)
 
->[4. Referências](#4-referências)
+>[4. Requisitos Elicitados](#4-requisitos-elicitados)
+
+>[5. Referências](#4-referências)
 
 # 1. Introdução
 
@@ -48,8 +52,40 @@
 
 * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)
 
+# 4. Requisitos Elicitados
 
-# 4. Referências
+| Número | Requisito | Técnica |
+|:------:|:---------:|:-------:|
+| 1 | O usuário deve ser capaz de se registrar no site | Observação Participativa |
+| 2 | O usuário, como cliente, deve ser capaz de logar no site | Observação Participativa |
+| 3 | O usuário deve está de acordo com a política de privacidade | Observação Participativa |
+| 4 | O usuário deve ser capaz de visualizar os produtos ||
+| 5 | O usuário deve ser capaz de visualizar cada categoria separadamente ||
+| 6 | O usuário deve ser capaz de acessar o feed de conteúdo ||
+| 7 | O usuário deve ser capaz de visualizar as informações do produto||
+| 8 | O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria ||
+| 9 | O usuário deve ser capaz de adicionar produtos ao carrinho ||
+| 10 | O usuário deve ser capaz de alterar as quantidades do produto no carrinho ||
+| 11 | O usuário deve ser capaz de excluir produtos do carrinho ||
+| 12 | O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho ||
+| 13 | O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone ||
+| 14 | O usuário, como cliente, deve ser capaz de consultar os seus pedidos ||
+| 15 | O usuário deve ser capaz de montar o setup à sua escolha ||
+| 16 | O usuário, como administrador, deve ser capaz de cadastrar os produtos com todas suas informações ||
+| 17 | O usuário, como administrador, deve ser capaz de cadastrar categorias de produto ||
+| 18 |||
+||||
+||||
+||||
+||||
+| |||
+||||
+||||
+||||
+||||
+
+
+# 5. Referências
 
 >[Boas práticas para a elicitação de requisitos](https://www.ibm.com/developerworks/community/blogs/tlcbr/entry/boas_praticas_para_a_elicitacao_de_requisitos?lang=en)
 
