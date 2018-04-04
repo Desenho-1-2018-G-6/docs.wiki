@@ -18,3 +18,14 @@
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 * [Diagrama de Casos de Uso]()
+
+# Modelagem
+## Modelagem Estrela
+
+* [iStarSD]()
+    * [Diagrama geral](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSD.jpg?raw=true)
+* [iStarSR]()
+    * [Usuário](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Usu%C3%A1rio.jpg?raw=true)
+    * [Cliente](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Cliente.jpg?raw=true)
+    * [Administrador](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Administrador.jpg?raw=true)
+    * [Sistema](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Sistema.jpg?raw=true)
