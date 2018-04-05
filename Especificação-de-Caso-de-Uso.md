@@ -34,7 +34,7 @@
 * [UC04 - Editar Dados Cadastrais](https://github.com/Desenho-1-2018-G-6/docs/wiki/Editar-Dados-Cadastrais)
 * [UC05 - Cadastrar Categoria de Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Cadastrar-Categoria-de-Produto)
 * [UC06 - Adicionar Produto no Carrinho](https://github.com/Desenho-1-2018-G-6/docs/wiki/Adicionar-Produto-no-Carrinho)
-* [UC07 - Alterar Preços de Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Alterar-Precos-de-Produto)
+* [UC07 - Alterar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Alterar-Produto)
 * [UC08 - Buscar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto)
 * [UC09 - Visualizar Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Produto)
 * [UC10 - Realizar Compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra)
@@ -45,5 +45,7 @@
 * [UC15 - Realizar Pagamento](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Pagamento)
 * [UC16 - Montar Setup](https://github.com/Desenho-1-2018-G-6/docs/wiki/Montar-Setup)
 * [UC17 - Navegar Pelo Feed de Conteúdo](https://github.com/Desenho-1-2018-G-6/docs/wiki/Navegar-Feed-de-Conteudo)
+* [UC18 - Excluir Produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Excluir-Produto)
+* [UC19 - Excluir Categoria](https://github.com/Desenho-1-2018-G-6/docs/wiki/Excluir-Categoria)
 
 # 4. Referências
