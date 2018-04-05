@@ -5,7 +5,7 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-gerenciamento-de-comunicacao)
 * [Documento de Gerência de Riscos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Ger%C3%AAncia-de-Riscos)
   * [Riscos do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Riscos-do-Projeto)
-* [Plano de Gerenciamento de Reqisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Requisitos)
+* [Plano de Gerenciamento de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 # Gerenciamento de Requisitos
 
