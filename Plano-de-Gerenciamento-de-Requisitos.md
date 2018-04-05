@@ -1,6 +1,7 @@
 |    Data    | Versão | Modificação | Autor |
 |:----------:|:------:|:-----------:|:-----:|
 | 04/04/2018 | 1.0 | Estruturação básica e escrita do documento | Lucas Martins |
+| 05/04/2018 | 1.1 | Escrita das descrições de _Features_ e _User Stories_ | Lucas Martins |
 ---
 
 # Plano de Gerenciamento de Requisitos
@@ -122,7 +123,7 @@ RE n
 
 ##### 4.1.2.5. Caso de Uso
 
-O Caso de Uso é o nível mais baixo dentro da rastrabilidade de requisitos desenvolvida no projeto, estes requisitos podem ser caracterizados dentro do sistema como ações a serem realizadas por um determinato Ator. A Documentação dos UC devem ser feitas da seguinte forma:
+Os Casos de Uso podem ser caracterizados dentro do sistema como ações a serem realizadas por um determinato Ator. A Documentação dos UC devem ser feitas da seguinte forma:
 
 * **Identificador**: Deve-se usar a sigla **UC + número** do requisito de acordo com a sequência crescente dos identificadores.
 
@@ -142,7 +143,7 @@ UC n
 
 ##### 4.1.2.6. _Features_
 
-Dentro do contexto do projeto, os Problemas são o nível mais alto de requisito. Os Problemas geralmente descrevem um contexto indesejado que levou à demanda de uma solução de software. Sua documentação deve conter os seguintes campos:
+As _Features_ representam as funcionalidades que devem ser implementadas ao longo do desenvolvimento do produto. Elas agrupam _User Stories_ relacionadas, e devem conter os seguintes campos:
 
 * **Identificador**: deve-se usar a sigla **FT + número** do requisito de acordo com a sequência crescente dos identificadores.
 
@@ -154,6 +155,8 @@ FT n
 * **Descrição**: descrição da feature;
 
 ##### 4.1.2.7. _User Stories_
+
+As _User Stories_ são o nível mais baixo da rastreabilidade neste projero, e se referem às partes de uma _Feature_, auto-contidas, que abordam a funcionalidade do ponto de vista do usuário. Sua documentação deve conter os seguintes campos: 
 
 * **Identificador**: deve-se usar a sigla **US + número** do requisito de acordo com a sequência crescente dos identificadores.
 
