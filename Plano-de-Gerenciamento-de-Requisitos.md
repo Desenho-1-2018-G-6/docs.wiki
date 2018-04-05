@@ -134,8 +134,8 @@ UC n
 * **Descrição**: Descrição do requisito; 
 * **Ator Principal**
 * **Condições**
-    * **Pré-Condições**
-    * **Pós-Condições**
+    * *Pré-Condições*
+    * *Pós-Condições*
 * **Fluxo de Eventos**
     * Fluxo Básico
     * Fluxo Alternativo
