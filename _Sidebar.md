@@ -7,6 +7,10 @@
   * [Riscos do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Riscos-do-Projeto)
 * [Plano de Gerenciamento de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
+# Arquitetura
+
+* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes)
+
 # Gerenciamento de Requisitos
 
 ## Elicitação de Requisitos
