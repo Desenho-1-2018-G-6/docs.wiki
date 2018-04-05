@@ -166,6 +166,9 @@ US n
 
 * **Nome**: nome da User Story;
 * **Critérios de Aceitação**: Descrição, utilizando “voz de usuário” dos critérios necessários para que a história seja considerada completa;
+* **Prioridade**: Tipo de prioridade definida com o _framework_ MoSCoW;
+* **Status**: Representa o andamento da US (To Do, Doing, Done, por exemplo).
+
 
 #### 4.1.3. Matriz de Rastreabilidade de Requisitos
 
