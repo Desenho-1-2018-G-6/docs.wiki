@@ -1,3 +1,7 @@
+# Pré-Rastreabilidade
+
+* [5W2H](https://github.com/Desenho-1-2018-G-6/docs/wiki/5W2H)
+
 # Gerenciamento de Projeto
 
 * [Plano de Gerência e Configuração de Software](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de--ger%C3%AAncia-e-configura%C3%A7%C3%A3o-de-software)
