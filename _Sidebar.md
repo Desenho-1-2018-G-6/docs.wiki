@@ -18,12 +18,12 @@
 * Técnica de Priorização de Requisitos
   * [MoSCoW](https://github.com/Desenho-1-2018-G-6/docs/wiki/Priorizacao-de-Requisitos-MoSCoW)
 
-## Modelagem
+# Modelagem
+
+## Especificação de Casos de Uso
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
-* [Diagrama de Casos de Uso]()
 
-# Modelagem
 ## Modelagem Estrela
 
 * [iStarSD]()
