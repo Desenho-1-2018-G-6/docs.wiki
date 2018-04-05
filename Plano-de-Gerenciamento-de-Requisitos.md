@@ -14,7 +14,7 @@ Este documento tem como objetivo descrever o processo de gerenciamento de requis
 
 Uma das práticas mais importantes da Engenharia de Software é a atividade de Elicitação de Requisitos. A qual busca entender as necessidades do cliente e suas regras de negócio.
 
-Não tratando simplesmente da prática de levantamento de requisitos, alguns profissionais utilizam o termo de elicitação, pois tratam também da identificação dos fatos que os compõe e os solucionando.
+Não tratando simplesmente da prática de levantamento de requisitos, alguns profissionais utilizam o termo de elicitação, pois tratam também da identificação dos fatos que os compõem e os solucionando.
 
 Para a execução desta fase adequadamente existem diversas estratégias bem definidas para elicitação de requisitos, propostas por vários autores. Cada uma destas técnicas oferece insumos úteis para a elicitação, porém algumas se adequam mais a determinados contextos que outras. Seguindo esse ponto de vista, a equipe selecionou as seguintes técnicas de elicitação:
 
@@ -156,7 +156,7 @@ FT n
 
 ##### 4.1.2.7. _User Stories_
 
-As _User Stories_ são o nível mais baixo da rastreabilidade neste projero, e se referem às partes de uma _Feature_, auto-contidas, que abordam a funcionalidade do ponto de vista do usuário. Sua documentação deve conter os seguintes campos: 
+As _User Stories_ são o nível mais baixo da rastreabilidade neste projeto, e se referem às partes de uma _Feature_, auto-contidas, que abordam a funcionalidade do ponto de vista do usuário. Sua documentação deve conter os seguintes campos: 
 
 * **Identificador**: deve-se usar a sigla **US + número** do requisito de acordo com a sequência crescente dos identificadores.
 
@@ -164,7 +164,7 @@ As _User Stories_ são o nível mais baixo da rastreabilidade neste projero, e s
 US n
 ```
 
-* **Nome**: nome da User Storie;
+* **Nome**: nome da User Story;
 * **Critérios de Aceitação**: Descrição, utilizando “voz de usuário” dos critérios necessários para que a história seja considerada completa;
 
 #### 4.1.3. Matriz de Rastreabilidade de Requisitos
