@@ -123,7 +123,7 @@ RE n
 
 ##### 4.1.2.5. Caso de Uso
 
-Os Casos de Uso podem ser caracterizados dentro do sistema como ações a serem realizadas por um determinato Ator. A Documentação dos UC devem ser feitas da seguinte forma:
+Os Casos de Uso podem ser caracterizados dentro do sistema como ações a serem realizadas por um determinado Ator. A Documentação dos UC devem ser feitas da seguinte forma:
 
 * **Identificador**: Deve-se usar a sigla **UC + número** do requisito de acordo com a sequência crescente dos identificadores.
 
