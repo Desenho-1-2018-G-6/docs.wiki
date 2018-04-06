@@ -33,7 +33,7 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-| Ator Principal | Usuário e/ou usuário cadastrado |
+| Ator Principal | Usuário e/ou cliente |
 | Ator Secundário | Sistema |
 
 # 3. Pré-Condições
@@ -47,7 +47,7 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-| P01 | O usuário e/ou usuário cadastrado clica na opção de visualizar carrinho |
+| P01 | O usuário e/ou cliente clica na opção de visualizar carrinho |
 | P02 | O usuário é redirecinado para a página do carrinho |
 | P03 | O sistema exibirá o status e os itens do seu carrinho |
 

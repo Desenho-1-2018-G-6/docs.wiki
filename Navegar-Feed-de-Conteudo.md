@@ -28,13 +28,13 @@
 
 # 1. Descrição
 
-&emsp;&emsp; Permitir com que o usuário e/ou o [usuário cadastrado](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro) navegue pelo _feed_ de conteúdo, visualizando produtos em destaque.
+&emsp;&emsp; Permitir com que o usuário e/ou o [cliente](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Cadastro) navegue pelo _feed_ de conteúdo, visualizando produtos em destaque.
 
 # 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
-| Ator Principal  | Usuário e/ou usuário cadastrado |
+| Ator Principal  | Usuário e/ou cliente |
 | Ator Secundário | Sistema |
 
 # 3. Pré-Condições
@@ -47,10 +47,10 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-| P01 | O usuário e/ou usuário cadastrado acessa a página inicial do site |
+| P01 | O usuário e/ou cliente acessa a página inicial do site |
 | P02 | O sistema disponibilizará conteúdos em destaque na página inicial |
-| P03 | O usuário e/ou usuário cadastrado tem acesso ao conteúdo disponibilizados |
-| P04 | O usuário e/ou usuário cadastrado navega e interage com o conteúdo |
+| P03 | O usuário e/ou cliente tem acesso ao conteúdo disponibilizados |
+| P04 | O usuário e/ou cliente navega e interage com o conteúdo |
 | P05 | O sistema encerra o fluxo básico |
 
 # 5. Fluxo Alternativo

@@ -33,7 +33,7 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-|   Ator Principal   |   Usuário e usuário cadastrado   |
+|   Ator Principal   |   Usuário e cliente   |
 
 # 3. Pré-Condições
 

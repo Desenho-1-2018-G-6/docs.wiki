@@ -34,7 +34,7 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-| Ator Principal | Usuário e/ou usuário cadastrado |
+| Ator Principal | Usuário e/ou cliente |
 | Ator Secundário | Sistema |
 
 # 3. Pré-Condições
@@ -48,7 +48,7 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-|   P01   | O usuário e/ou usuário cadastrado deverá clicar para [visualizar seu carrinho]https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Carrinho) |
+|   P01   | O usuário e/ou cliente deverá clicar para [visualizar seu carrinho]https://github.com/Desenho-1-2018-G-6/docs/wiki/Visualizar-Carrinho) |
 | P02 | O usuário deverá clicar na opção de exclusão ao lado do item desejado |
 |
 

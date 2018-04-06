@@ -34,7 +34,7 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-|   Ator(es) principa(is)   |   Usuário Normal e Usuário Cadastrado   |
+|   Ator(es) principa(is)   |   Usuário Normal e cliente   |
 | Ator secundário | Sistema |
 
 # 3. Pré-Condições

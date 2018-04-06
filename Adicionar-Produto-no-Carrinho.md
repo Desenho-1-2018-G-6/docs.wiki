@@ -33,13 +33,13 @@
 ***
 
 # 1. Descrição
-&emsp;&emsp; Este caso de uso representa a opção do usuário normal e o usuário cadastrado adicionar produtos ao carrinho virtual de compras do site, podendo no fim [realizar a compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra) dos itens contidos dentro dele.
+&emsp;&emsp; Este caso de uso representa a opção do usuário normal e o cliente adicionar produtos ao carrinho virtual de compras do site, podendo no fim [realizar a compra](https://github.com/Desenho-1-2018-G-6/docs/wiki/Realizar-Compra) dos itens contidos dentro dele.
 
 # 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
-|   Ator(es) principa(is)  |   Usuário normal e Usuário cadastrado   |
+|   Ator(es) principa(is)  |   Usuário normal e cliente   |
 |   Ator secundário   |   Sistema   |
 
 # 3. Pré-Condições

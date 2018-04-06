@@ -33,12 +33,12 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-|  Ator(es) Principal(ais)  |   Usuário e/ou Usuário cadastrado   |
+|  Ator(es) Principal(ais)  |   Usuário e/ou cliente   |
 | Ator Secundário | Sistema |
 
 # 3. Pré-Condições
 
- <p align="justify"> &emsp;&emsp; O usuário e/ou Usuário cadastrado deve acessar a plataforma <i>online</i>.</p>
+ <p align="justify"> &emsp;&emsp; O usuário e/ou cliente deve acessar a plataforma <i>online</i>.</p>
 
 # 4. Fluxo Básico
 
@@ -46,10 +46,10 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-| P01 | O usuário e/ou usuário cadastrado localiza a ferramenta de busca no site |
-| P02 | O usuário e/ou usuário cadastrado clica na ferramenta e digita a(s) palavra(s) chave(s) que se relaciona com o produto desejado |
+| P01 | O usuário e/ou cliente localiza a ferramenta de busca no site |
+| P02 | O usuário e/ou cliente clica na ferramenta e digita a(s) palavra(s) chave(s) que se relaciona com o produto desejado |
 | P03 | O sistema encontra o produto com um algoritmo de busca |
-| P04 | O sistema exibe para o usuário e/ou usuário cadastrado o produto encontrado |
+| P04 | O sistema exibe para o usuário e/ou cliente o produto encontrado |
 
 # 5. Fluxo Alternativo
 
@@ -65,7 +65,7 @@
 
 # 7. Pós-Condição
 
- <p align="justify"> &emsp;&emsp; Após o usuário e/ou usuário cadastrado clicar no produto a sua escolha que foi exibido pelo sistema, é redirecionado para a página de descrição do produto.</p>
+ <p align="justify"> &emsp;&emsp; Após o usuário e/ou cliente clicar no produto a sua escolha que foi exibido pelo sistema, é redirecionado para a página de descrição do produto.</p>
 
 # 8. Regras de negócio
 

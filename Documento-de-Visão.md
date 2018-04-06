@@ -73,7 +73,7 @@ Este documento visa o entendimento geral do projeto, ao definir as necessidades 
 |:--------:|:-------------:|:---------------------------:|:-------------:|
 | Administrador | Administra os itens disponíveis do site | Disponibilizar itens para compra, preços do produto e quantidade em estoque | Dono do e-commerce |
 | Usuário | Visitante do site que deseja efetuar uma compra ou consultar os produtos disponíveis | Navegar pelo site, visualizar os produtos, montar um produto e adicionar itens ao carrinho  | Potencial comprador |
-| Cliente | Usuário cadastrado no site que pode efetuar uma compra | Os mesmos que o usuário além de realizar uma compra, escolher forma de pagamento e visualizar compras anteriores | Comprador de produtos do site |
+| Cliente | cliente no site que pode efetuar uma compra | Os mesmos que o usuário além de realizar uma compra, escolher forma de pagamento e visualizar compras anteriores | Comprador de produtos do site |
 
 ### 3.3 Ambiente do Usuário
 O Mamid é uma aplicação web que pode ser acessada e utilizada em navegadores como:
@@ -187,7 +187,7 @@ O Mamid é uma aplicação web que pode ser acessada e utilizada em navegadores 
   </tr>
   <tr>
     <th class="tg-yw4l">Tipo</td>
-    <td class="tg-yw4l">Usuário cadastrado na aplicação</td>
+    <td class="tg-yw4l">cliente na aplicação</td>
   </tr>
   <tr>
     <th class="tg-yw4l">Responsabilidade</td>

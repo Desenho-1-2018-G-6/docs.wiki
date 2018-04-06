@@ -27,13 +27,13 @@
 ***
 
 # 1. Descrição
- <p align="justify"> &emsp;&emsp;Permite com que o usuário cadastrado acesse o histórico e a informações de todos os pedidos. </p>
+ <p align="justify"> &emsp;&emsp;Permite com que o cliente acesse o histórico e a informações de todos os pedidos. </p>
 
 # 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
-|   Ator Principal   | Usuário Cadastrado  |
+|   Ator Principal   | cliente  |
 | Ator Secundário | Sistema |
 
 
@@ -47,8 +47,8 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-|   P01   | O usuário cadastrado deverá acessar o seu perfil |
-| P02 | O usuário cadastrado deverá clicar na aba de pedidos |
+|   P01   | O cliente deverá acessar o seu perfil |
+| P02 | O cliente deverá clicar na aba de pedidos |
 | P03 | O sistema irá direcionar o usuário para a especificação de todos seus produtos |
 
 # 5. Fluxo Alternativo

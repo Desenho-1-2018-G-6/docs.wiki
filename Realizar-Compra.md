@@ -34,7 +34,7 @@
 
 | Tipo | Nome |
 |:----:|:----:|
-| Ator Principal | Usuário Cadastrado |
+| Ator Principal | cliente |
 | Ator Secundário | Sistema |
 
 # 3. Pré-Condições
@@ -74,7 +74,7 @@
 | Passo | Descrição |
 |:----:|:----:|
 |  P01  | O usuário visualizará o produto na <i>home</i> |
-|  P02  | Caso seja usuário cadastrado, seguir o FA01 |
+|  P02  | Caso seja cliente, seguir o FA01 |
 |  P03  | Caso seja usuário não cadastrado, seguir o FB01 |
 
 # 6. Fluxo de Exceção

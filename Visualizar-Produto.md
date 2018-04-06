@@ -38,7 +38,7 @@
 
 # 3. Pré-Condições
 
-<p align="justify"> &emsp;&emsp; O usuário e/ou usuário cadastrado deve acessar a plataforma do <i>e-commerce</i>.</p>
+<p align="justify"> &emsp;&emsp; O usuário e/ou cliente deve acessar a plataforma do <i>e-commerce</i>.</p>
 
 # 4. Fluxo Básico
 
@@ -46,7 +46,7 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-| P01 | O usuário e/ou usuário cadastrado [pesquisa por um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto) no campo indicado |
+| P01 | O usuário e/ou cliente [pesquisa por um produto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Buscar-Produto) no campo indicado |
 | P02 | O usuário clicará no produto a sua escolha |
 | P03 | O usuário será redirecionado para página de visualização do produto que escolheu na busca |
 
@@ -56,9 +56,9 @@
 
 | Passo | Descrição |
 |:----:|:----:|
-|   P01   | O usuário e/ou usuário cadastrado encontra um produto na <i>home</i> do <i>site</i>|
-| P02 | O usuário e/ou usuário cadastrado clica no produto encontrado |
-| P03 | O sistema redireciona o usuário e/ou usuário cadastrado para página de visualização do produto |
+|   P01   | O usuário e/ou cliente encontra um produto na <i>home</i> do <i>site</i>|
+| P02 | O usuário e/ou cliente clica no produto encontrado |
+| P03 | O sistema redireciona o usuário e/ou cliente para página de visualização do produto |
 
 # 6. Fluxo de Exceção
 
@@ -66,7 +66,7 @@
 
 # 7. Pós-Condição
 
- <p align="justify"> &emsp;&emsp;O usuário e/ou usuário cadastrado conseguirá visualizar todas as informações pertinentes ao produto escolhido. </p>
+ <p align="justify"> &emsp;&emsp;O usuário e/ou cliente conseguirá visualizar todas as informações pertinentes ao produto escolhido. </p>
 
 # 8. Regras de negócio
 
