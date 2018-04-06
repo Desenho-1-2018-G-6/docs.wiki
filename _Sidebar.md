@@ -1,6 +1,7 @@
 # Pré-Rastreabilidade
 
 * [5W2H](https://github.com/Desenho-1-2018-G-6/docs/wiki/5W2H)
+* [RichPicture](https://github.com/Desenho-1-2018-G-6/docs/wiki/RichPicture)
 
 # Gerenciamento de Projeto
 
@@ -11,10 +12,13 @@
   * [Riscos do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Riscos-do-Projeto)
 * [Plano de Gerenciamento de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Requisitos)
 * [Plano de Gerencia de Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Projeto)
+* [Plano de Gerenciamento de Qualidade](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 # Arquitetura
 
 * [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes)
+
+* [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Arquitetura)
 
 # Gerenciamento de Requisitos
 
@@ -34,11 +38,16 @@
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 
+## Product Backlog
+
+* [User Stories](https://github.com/Desenho-1-2018-G-6/docs/wiki/User-Stories)
+
 ## Modelagem Estrela
 
-* [iStarSD]()
+* iStarSD
     * [Diagrama geral](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSD.jpg?raw=true)
-* [iStarSR]()
+
+* iStarSR
     * [Usuário](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Usu%C3%A1rio.jpg?raw=true)
     * [Cliente](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Cliente.jpg?raw=true)
     * [Administrador](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Administrador.jpg?raw=true)
