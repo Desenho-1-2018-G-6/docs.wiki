@@ -32,4 +32,4 @@
 
 # 3. Diagrama de Classes
 
-![Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagrama_de_Classes/Diagrama%20de%20classe.jpg?raw=true)
+![diagrama de classes](https://user-images.githubusercontent.com/26308278/38419904-7f45df88-3978-11e8-9a82-2fb1a2a15820.jpg)
