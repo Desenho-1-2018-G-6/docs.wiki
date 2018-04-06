@@ -62,5 +62,5 @@ A modelagem básica do processo PSM é:
 ### Testes unitários
   <img src="https://i.imgur.com/VwNuNaW.png" width="600" height="300" />
 
-## Verificação e Validação de Testes Funcionais
+### Verificação e Validação de Testes Funcionais
   <img src="https://i.imgur.com/1AO2nIu.png" width="800" height="400" />
