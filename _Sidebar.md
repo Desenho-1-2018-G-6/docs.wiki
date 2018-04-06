@@ -52,3 +52,7 @@
     * [Cliente](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Cliente.jpg?raw=true)
     * [Administrador](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Administrador.jpg?raw=true)
     * [Sistema](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Sistema.jpg?raw=true)
+
+# Protótipo
+
+* [Versão 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Prototipo-1)
