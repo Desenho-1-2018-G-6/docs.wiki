@@ -56,6 +56,8 @@
 
 ## NFR _Framework_
 
+* [NFR - Usabilidade](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_NFR/NFR%20-%20Usabilidade.jpg?raw=true)
+
 # Protótipo
 
 * [Versão 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Prototipo-1)
