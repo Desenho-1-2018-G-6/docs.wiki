@@ -5,6 +5,7 @@
 
 # Gerenciamento de Projeto
 
+* [Documento de Visão](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Vis%C3%A3o)
 * [Plano de Gerência e Configuração de Software](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de--ger%C3%AAncia-e-configura%C3%A7%C3%A3o-de-software)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-gerenciamento-de-recursos-humanos)
 * [Plano de Gerenciamento de Comunicação](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-gerenciamento-de-comunicacao)
