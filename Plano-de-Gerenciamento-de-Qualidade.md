@@ -1,3 +1,9 @@
+# Histórico de Revisão
+
+|    Data    | Versão |        Descrição        |       Autor     |
+|:----------:|:------:|:-----------------------:|:---------------:|
+| 06/04/2018 |  1.0   |  Criação da primeira versão   | Ícaro Oliveira e Guilherme Lacerda |
+
 # PSM
 &emsp;&emsp; A abordagem Practical Software and Systems Measurement (PSM) tem como alvo especificar uma série de práticas, ferramentas e serviços.
 
@@ -51,7 +57,7 @@ A modelagem básica do processo PSM é:
 
 ## Processo do Gerenciamento de Qualidade
 ### Métricas
-  <img src="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/images/produto.png" width="1200" height="400" />
+  <img src="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/images/produto.png"/>
 
 ### Testes unitários
   <img src="https://i.imgur.com/VwNuNaW.png" width="600" height="300" />
