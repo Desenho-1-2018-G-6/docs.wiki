@@ -40,3 +40,4 @@
 |    US018    |   Funcional   | Administrador        | excluir um produto |   ele não esteja mais disponível na vitrine  | Could Have | To Do |
 |    US019    |   Funcional   | Administrador        | excluir uma categoria |    ela não esteja mais disponível no site | Could Have | To Do |
 |    US020    |   Funcional   | Cliente        | cancelar uma compra |    o fluxo da compra seja interrompido | Could Have | To Do |
+|    US021    |  Funcional   |  Usuário  | me tornar um administrador | possa gerenciar o site |
