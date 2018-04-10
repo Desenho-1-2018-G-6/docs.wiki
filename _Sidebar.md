@@ -65,3 +65,4 @@
 # Sprints
 
 * [Sprint 0](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-0)
+* [Planejamento da Sprint 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Planejamento-da-Sprint-01)
