@@ -43,3 +43,4 @@
 |    US020    |   Funcional   | Cliente        | cancelar uma compra |    o fluxo da compra seja interrompido | Could Have | To Do |
 |    US021    |  Funcional   |  Usuário  | me tornar um administrador | possa gerenciar o site | Must Have | To Do |
 |   US022   | Funcional  |  Usuário  | me tornar um cliente  | possa fazer compras no site | Must Have | To Do |
+|  US023  | Funcional | Administrador | adicionar um novo produto | fique disponível para compra | Must Have | To Do |
