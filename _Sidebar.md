@@ -1,3 +1,5 @@
+![logo](https://user-images.githubusercontent.com/26297247/39026715-e736f616-4424-11e8-830c-4a5fe9d70592.png)
+
 # Pré-Rastreabilidade
 
 * [5W2H](https://github.com/Desenho-1-2018-G-6/docs/wiki/5W2H)
