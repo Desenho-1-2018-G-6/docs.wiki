@@ -64,6 +64,10 @@
 
 * [Versão 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Prototipo-1)
 
+# Léxicos
+
+* [Léxico do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/L%C3%A9xicos)
+
 # Sprints
 
 * [Sprint 0](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-0)
