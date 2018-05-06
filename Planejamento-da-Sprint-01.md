@@ -1,7 +1,7 @@
 # Planning Sprint 01
 ## Objetivos da Sprint
 * Começar o código
-* Melhorar de classes
+* Melhoria das classes
 * Estudar os padrões de projeto para aplicá-los
 * Testar o login e as novas histórias
 ## Pairings
