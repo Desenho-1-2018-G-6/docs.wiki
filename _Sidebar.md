@@ -71,4 +71,13 @@
 # Sprints
 
 * [Sprint 0](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-0)
-* [Planejamento da Sprint 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01)
+* [Sprint 1](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01#1-planning)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01#2-retrospectiva)
+* [Sprint 2](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-02)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-02#1-planning)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01#2-retrospectiva)
+* [Sprint 3](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-03)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-03#1-planning)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-01#2-retrospectiva)
+
