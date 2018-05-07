@@ -4,6 +4,13 @@
 
 >[2. Retrospectiva](#2-retrospectiva)
 
+# Sprint
+
+&emsp; Sprint planejada para ser executada ao decorrer de uma semana.
+
+**Início:** 09/04
+**Término:** 16/04
+
 # 1. Planning
 ## Objetivos da Sprint
 * Começar o código
