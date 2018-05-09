@@ -43,11 +43,44 @@
 
 - Realizar minha compra  - André Bedran e Lucas Martins 
 
+- Finalizar a historia da Sprint 1 ( Carrinho ) - Thalisson
+
 - Cadastrar categorias de produto (composite) - Thalisson e Lucas Malta
 
 - Terminar o administrador e o respectivo _frontend_ - Guilherme Lacerda e Guilherme Augusto
 
 # 2. Retrospectiva
 
+## O que foi feito
+
+- Fazer busca por produto e refatoração do diagrama de classe - Ícaro e Lucas Malta (Trocou com Ateldy) - **Finalizado**
+
+- Realizar minha compra  - André Bedran e Lucas Martins - **Incompleto - Pendência**
+
+- Finalizar a historia da Sprint 1 ( Carrinho ) - Thalisson - **Finalizado**
+
+- Cadastrar categorias de produto (composite) - Thalisson e Lucas Malta - **Incompleto - Pendência**
+
+- Terminar o administrador e o respectivo _frontend_ - Guilherme Lacerda e Guilherme Augusto - **Finalizado**
+
+## Pontos Positivos
+
+- Identificação e aplicação de novos padrões de projeto
+
+- Pendências concluídas
+
+## Pontos Negativos
+
+- Muitas histórias incompletas
+
+- Reuniões não aconteceram (proximidade da prova)
+
+- Sem testes
+
+## Melhorias
+
+- Realizar testes
+
+- Comprometimento do time
 
 
