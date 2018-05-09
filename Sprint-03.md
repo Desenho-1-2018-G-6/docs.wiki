@@ -39,13 +39,13 @@
 
 ## Planned Stories
 
-- Fazer busca por produto e refatoração do diagrama de classe - Ícaro e Ateldy - **Incompleto**
+- Fazer busca por produto e refatoração do diagrama de classe - Ícaro e Ateldy
 
-- Realizar minha compra  - André Bedran e Lucas Martins - **Incompleto** 
+- Realizar minha compra  - André Bedran e Lucas Martins 
 
-- Cadastrar categorias de produto (composite) - Thalisson e Lucas Malta - **Incompleto**
+- Cadastrar categorias de produto (composite) - Thalisson e Lucas Malta
 
-- Terminar o administrador e o respectivo _frontend_ - Guilherme Lacerda e Guilherme Augusto - **Completo**
+- Terminar o administrador e o respectivo _frontend_ - Guilherme Lacerda e Guilherme Augusto
 
 # 2. Retrospectiva
 
