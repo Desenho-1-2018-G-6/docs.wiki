@@ -21,22 +21,43 @@
 
 # 2. Resultados da Observação Participativa
 
-<b>Cadastro</b>
+Cada história de usuário está associada, consequentemente, a um requisito que foi elicitado via prática da observação participativa. As imagens são recorrentes às observações de dois sites "concorrentes" e que foram utilizados como base para nossa técnica de elicitação.
 
-O usuário acessa o site e clicou na opção de se registrar no site e teve as opções de se cadastrar utilizando e-mail. No perfil de usuário, atribui-se um nome, data de nascimento, sexo, CPF e telefone. O usuário aceita está de acordo com a política de privacidade. 
+## 1. US001 - Cadastro
 
-Posteriormente os dados cadastrados pôdem ser alterados.
+O usuário acessa o site e clicou na opção de se registrar no site e teve as opções de se cadastrar utilizando e-mail. No perfil de usuário, atribui-se um nome, data de nascimento, sexo, CPF e telefone. O usuário aceita está de acordo com a política de privacidade.
 
-<b>Login</b>
+![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
+
+![cadastro-pichau](https://user-images.githubusercontent.com/26297247/39894257-a194173e-547c-11e8-9a76-7481402c3b57.png)
+
+[Voltar para o início]()
+
+## 2. US002 - Login
 
 O usuário, ao acessar o site, clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
 
-<b>Utilização do e-commerce</b>
+![login-chipart](https://user-images.githubusercontent.com/26297247/39894513-781cd19c-547d-11e8-843d-c686bfcd912a.png)
 
-O usuário pode visualizar os produtos do e-commerce após acessar o feed de conteúdo. Há a possibilidade do usuário visualizar produtos através de categorias de interesse e na realização de buscas.
+![login-pichau](https://user-images.githubusercontent.com/26297247/39894537-8bade73c-547d-11e8-9859-e6b9f1fc4e76.png)
+
+[Voltar para o início]()
+
+
+## 3. US017 - O usuário deve ser capaz de visualizar o produto
+
+O usuário pode visualizar os produtos do e-commerce após acessar o feed de conteúdo.
+
+![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
+
+![produtos-pichau](https://user-images.githubusercontent.com/26297247/39894746-42d777f2-547e-11e8-9dae-298be531481c.png)
+
+[Voltar para o início]()
+
+
+ Há a possibilidade do usuário visualizar produtos através de categorias de interesse e na realização de buscas.
 
 Através do feed, o usuário clica no produto de interesse e visualiza as informações desse produto, como: nome, especificação, preço, quantidade em estoque e categoria.
 O usuário pode clicar na opção de adicionar produto ao carrinho para prosseguir a compra posteriormente. A quantidade pode ser alterada ou excluída no recurso "carrinho".
 
 O usuário, já logado como cliente, realiza o pagamento do carrinho. E então o pedido pôde ser consultado.
-
