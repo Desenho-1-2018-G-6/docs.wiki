@@ -80,4 +80,6 @@
 * [Sprint 3](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-03)
     * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-03#1-planning)
     * [Retrospectiva](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-03#2-retrospectiva)
+* [Sprint 4](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-04)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/docs/wiki/Sprint-04#1-planning)
 
