@@ -37,11 +37,13 @@ No processo é feito o levantamento dos requisitos, por meio de técnicas de dua
 
 Da metodologia **RUP**, foi decidido adicionar artefatos para serem produzidos e usados durante os projetos. Os artefatos são usados para capturar e transmitir informações do projeto. Eles podem ser documentos, diagramas e modelagens. Os artefatos escolhidos deste framework foram:
 
-[Documento de Visão](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Vis%C3%A3o):  visa o entendimento geral do projeto, ao definir as necessidades para o desenvolvimento do projeto em alto nível de abstração;
+* [Documento de Visão](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Vis%C3%A3o):  visa o entendimento geral do projeto, ao definir as necessidades para o desenvolvimento do projeto em alto nível de abstração;
 
-[Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Arquitetura): visa atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software;
+* [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Arquitetura): visa atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software;
 
-[Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes): dá a visão de implementação do projeto aos desenvolvedores.
+* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes): dá a visão de implementação do projeto aos desenvolvedores.
+
+* [Especificação de Caso de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso): utiliza os métodos de descrição de caso de uso, que descreverá todo o comportamento do sistema de acordo com as interações dos usuários e do sistema.
 
 # 3. Ciclo de Vida do Projeto 
 
