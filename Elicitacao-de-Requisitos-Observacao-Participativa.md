@@ -38,6 +38,11 @@ O usuário acessa o site e clicou na opção de se registrar no site e teve as o
 O usuário, ao acessar o site, clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
 
 ![login-chipart](https://user-images.githubusercontent.com/26297247/39894513-781cd19c-547d-11e8-843d-c686bfcd912a.png)
+![screenshot from 2018-05-09 22-33-49](https://user-images.githubusercontent.com/26297247/39895290-0f09bf96-5480-11e8-895c-e52098783954.png)
+![screenshot from 2018-05-09 22-33-59](https://user-images.githubusercontent.com/26297247/39895292-10214e6c-5480-11e8-973b-be05ade6ba32.png)
+
+
+
 
 ![login-pichau](https://user-images.githubusercontent.com/26297247/39894537-8bade73c-547d-11e8-9859-e6b9f1fc4e76.png)
 
@@ -54,8 +59,69 @@ O usuário pode visualizar os produtos do e-commerce após acessar o feed de con
 
 [Voltar para o início]()
 
+## 5. O usuário deve ser capaz de visualizar cada categoria separadamente
 
  Há a possibilidade do usuário visualizar produtos através de categorias de interesse e na realização de buscas.
+
+ ![categoria-chipart](https://user-images.githubusercontent.com/26297247/39894990-0c9aaeec-547f-11e8-936c-5c0e342e67af.png)
+
+
+ ![categoria-pichau](https://user-images.githubusercontent.com/26297247/39895017-21af5eae-547f-11e8-8952-12a85cfbf45b.png)
+
+[Voltar para o início]()
+
+## 6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo
+
+Através de um botão de acesso, que por todos os sites investigados utilizam da logo marca, o usuário consegue acessar o feed de conteúdo.
+
+![screenshot from 2018-05-09 22-33-19](https://user-images.githubusercontent.com/26297247/39895152-9fa7a4ba-547f-11e8-9759-f0ccc12d28b6.png)
+
+![screenshot from 2018-05-09 22-33-27](https://user-images.githubusercontent.com/26297247/39895154-a1189516-547f-11e8-996c-5ac6c59bce4b.png)
+
+![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
+
+![produtos-pichau](https://user-images.githubusercontent.com/26297247/39894746-42d777f2-547e-11e8-9dae-298be531481c.png)
+
+[Voltar para o início]()
+
+## 7. US009 - O usuário deve ser capaz de visualizar as informações do produto
+
+O usuário consegue acessar as informações do produto, clicando no mesmo, após encontrá-lo via feed de conteúdo ou pesquisa.
+
+![screenshot from 2018-05-09 22-33-49](https://user-images.githubusercontent.com/26297247/39895290-0f09bf96-5480-11e8-895c-e52098783954.png)
+
+![screenshot from 2018-05-09 22-33-59](https://user-images.githubusercontent.com/26297247/39895292-10214e6c-5480-11e8-973b-be05ade6ba32.png)
+
+[Voltar para o início]()
+
+## 8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria
+
+A partir de um campo de pesquisa, o usuário consegue realizar buscas com palavras chaves, assim, relaciona um leque de produtos referentes as palavras digitadas.
+
+![screenshot from 2018-05-09 22-34-35](https://user-images.githubusercontent.com/26297247/39895347-443d87d8-5480-11e8-949f-a205d6204ec3.png)
+
+![screenshot from 2018-05-09 22-34-42](https://user-images.githubusercontent.com/26297247/39895348-44622b56-5480-11e8-9a0f-5680c6e578db.png)
+
+[Voltar para o início]()
+
+
+[Voltar para o início]()
+
+
+[Voltar para o início]()
+
+[Voltar para o início]()
+
+
+[Voltar para o início]()
+
+[Voltar para o início]()
+
+
+[Voltar para o início]()
+
+
+
 
 Através do feed, o usuário clica no produto de interesse e visualiza as informações desse produto, como: nome, especificação, preço, quantidade em estoque e categoria.
 O usuário pode clicar na opção de adicionar produto ao carrinho para prosseguir a compra posteriormente. A quantidade pode ser alterada ou excluída no recurso "carrinho".
