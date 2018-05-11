@@ -10,6 +10,8 @@
 
 >[2. Resultados da Observação Participativa](#2-resultados-da-observação-participativa)
 
+>* [1. US001 - Cadastro](#1-us001---cadastro)
+
 # 1. Introdução
 
 &emsp;&emsp; A técnica da observação participativa se baseia em uma análise e um estudo feito pelo Engenheiro de _Software_ para conseguir elicitar os requisitos com base na imersão em outras plataformas.
@@ -39,11 +41,6 @@ O usuário acessa o site e clicou na opção de se registrar no site e teve as o
 O usuário, ao acessar o site, clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
 
 ![login-chipart](https://user-images.githubusercontent.com/26297247/39894513-781cd19c-547d-11e8-843d-c686bfcd912a.png)
-![screenshot from 2018-05-09 22-33-49](https://user-images.githubusercontent.com/26297247/39895290-0f09bf96-5480-11e8-895c-e52098783954.png)
-![screenshot from 2018-05-09 22-33-59](https://user-images.githubusercontent.com/26297247/39895292-10214e6c-5480-11e8-973b-be05ade6ba32.png)
-
-
-
 
 ![login-pichau](https://user-images.githubusercontent.com/26297247/39894537-8bade73c-547d-11e8-9859-e6b9f1fc4e76.png)
 
@@ -129,22 +126,73 @@ A partir dos botões, respecitivamente, Comprar e Adicionar ao carrinho, o usuá
 
 Torna possível que o usuário exclua produtos do carrinho, adicionados por ele.
 
-[Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
+
+![screenshot from 2018-05-09 22-35-35](https://user-images.githubusercontent.com/26297247/39895703-93dc159c-5481-11e8-93ec-897bd40773bc.png)
+
+![screenshot from 2018-05-09 22-35-50](https://user-images.githubusercontent.com/26297247/39895706-95abf36a-5481-11e8-8d30-eeeb15b63a43.png)
 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
+
+## 12. US015 - O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho
+
+Para a realização do pagamento, o usuário deve estar logado, assim, se tornando um cliente.
+
+![screenshot from 2018-05-10 22-47-36](https://user-images.githubusercontent.com/26297247/39902398-2f4cf9ac-54a4-11e8-84d0-2485abca22aa.png)
+
+![screenshot from 2018-05-10 22-47-43](https://user-images.githubusercontent.com/26297247/39902399-2f8b50d0-54a4-11e8-91c3-db5ee7a185d8.png)
+
+![screenshot from 2018-05-10 22-47-20](https://user-images.githubusercontent.com/26297247/39902397-2f254178-54a4-11e8-98c7-f15aac303c0b.png)
+
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
+## 13. O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone
 
+O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de poder editá-los.
 
+![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
+
+![cadastro-pichau](https://user-images.githubusercontent.com/26297247/39894257-a194173e-547c-11e8-9a76-7481402c3b57.png)
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
+## 14. US012 - O usuário, como cliente, deve ser capaz de consultar os seus pedidos
 
+O usuário, como cliente, consegue acessar todos os pedidos já finalizados na plataforma.
 
+![screenshot from 2018-05-10 22-53-02](https://user-images.githubusercontent.com/26297247/39902547-efd3da38-54a4-11e8-8dc7-27142a7db96e.png)
 
-Através do feed, o usuário clica no produto de interesse e visualiza as informações desse produto, como: nome, especificação, preço, quantidade em estoque e categoria.
-O usuário pode clicar na opção de adicionar produto ao carrinho para prosseguir a compra posteriormente. A quantidade pode ser alterada ou excluída no recurso "carrinho".
+![screenshot from 2018-05-10 22-52-44](https://user-images.githubusercontent.com/26297247/39902548-f0e1ad7e-54a4-11e8-9b21-bbda54a34a5d.png)
 
-O usuário, já logado como cliente, realiza o pagamento do carrinho. E então o pedido pôde ser consultado.
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
+
+## 19. US004 - O usuário, como cliente, deve ser capaz de alterar os dados cadastrais
+
+O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de poder editá-los.
+
+![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
+
+![cadastro-pichau](https://user-images.githubusercontent.com/26297247/39894257-a194173e-547c-11e8-9a76-7481402c3b57.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
+
+## 22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações
+
+O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pelo administrador. Podendo o mesmo, fazer qualquer operação disponibilizada no produto. Assim, deverá guardar todas as informações.
+
+![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
+
+![produtos-pichau](https://user-images.githubusercontent.com/26297247/39894746-42d777f2-547e-11e8-9dae-298be531481c.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
+
+## 23. US023 - O produto deve possuir nome, especificação, preço, quantidade em estoque e categoria
+
+Os produtos cadastrados pelo administrador, deve possuir os campos desejados.
+
+![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
+
+![produtos-pichau](https://user-images.githubusercontent.com/26297247/39894746-42d777f2-547e-11e8-9dae-298be531481c.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
