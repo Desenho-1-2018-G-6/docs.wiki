@@ -7,6 +7,8 @@
 
 # Gerenciamento de Projeto
 
+* [Plano de Gerencia de Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Projeto)
+  * [Metodologia da Equipe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Projeto#2-metodologia-da-equipe)
 * [Documento de Visão](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Vis%C3%A3o)
 * [Plano de Gerência e Configuração de Software](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de--ger%C3%AAncia-e-configura%C3%A7%C3%A3o-de-software)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-gerenciamento-de-recursos-humanos)
@@ -14,7 +16,6 @@
 * [Documento de Gerência de Riscos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Ger%C3%AAncia-de-Riscos)
   * [Riscos do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Riscos-do-Projeto)
 * [Plano de Gerenciamento de Requisitos](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Requisitos)
-* [Plano de Gerencia de Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de Gerenciamento de Qualidade](https://github.com/Desenho-1-2018-G-6/docs/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 # Arquitetura
@@ -40,6 +41,10 @@
 ## Especificação de Casos de Uso
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
+
+## Diagramas de Sequência e Atividades
+
+* [Diagrama de Sequência](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Sequ%C3%AAncia)
 
 ## Product Backlog
 
