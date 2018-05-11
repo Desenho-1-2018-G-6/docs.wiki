@@ -7,24 +7,23 @@
 # Sumário
 
 >[1. Introdução](#1-introdução)
-
 >[2. Resultados da Observação Participativa](#2-resultados-da-observação-participativa)
-
->* [2. US002 - Login](#2-us002---login)
->* [3. US017 - O usuário deve ser capaz de visualizar o produto](#3-us017---o-usuário-deve-ser-capaz-de-visualizar-o-produto)
->* [5. O usuário deve ser capaz de visualizar cada categoria separadamente](#5-o-usuário-deve-ser-capaz-de-visualizar-cada-categoria-separadamente)
->* [6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo](#6-us003---o-usuário-deve-ser-capaz-de-acessar-o-feed-de-conteúdo)
->* [7. US009 - O usuário deve ser capaz de visualizar as informações do produto](#7-us009---o-usuário-deve-ser-capaz-de-visualizar-as-informações-do-produto)
->* [8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria](#8-us008---o-usuário-deve-ser-capaz-de-realizar-buscas-de-produtos-por-nome-ou-categoria)
->* [9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho](#9-us006---o-usuário-deve-ser-capaz-de-adicionar-produtos-ao-carrinho)
->* [10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho](#10-us011---o-usuário-deve-ser-capaz-de-alterar-as-quantidades-do-produto-no-carrinho)
->* [11. US014 - O usuário deve ser capaz de excluir produtos do carrinho](#11-us014---o-usuário-deve-ser-capaz-de-excluir-produtos-do-carrinho)
->* [12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho](#12-us015---usuário-como-cliente-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
->* [13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone](#13-o-perfil-do-usuário-cadastrado-deve-armazenar-nome-data-de-nascimento-sexo-CPF-telefone)
->* [14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos](#14-us012---o-usuário-como-cliente-deve-ser-capaz-de-consultar-os-seus-pedidos)
->* [19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais](#19-us004---o-usuário-como-cliente-deve-ser-capaz-de-alterar-os-dados-cadastrais)
->* [22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações](#22-o-sistema-deve-ser-capaz-de-armazenar-todos-os-produtos-com-suas-devidas-informações)
->* [23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria](#23-us023---o-produto-deve-possuir-nome-especificação-preço-quantidade-em-estoque-e-categoria)
+>* [2.1. US001 - Cadastro](#21-us001---cadastro)
+>* [2.2. US002 - Login](#22-us002---login)
+>* [2.3. US017 - O usuário deve ser capaz de visualizar o produto](#23-us017---o-usuário-deve-ser-capaz-de-visualizar-o-produto)
+>* [2.5. O usuário deve ser capaz de visualizar cada categoria separadamente](#25-o-usuário-deve-ser-capaz-de-visualizar-cada-categoria-separadamente)
+>* [2.6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo](#26-us003---o-usuário-deve-ser-capaz-de-acessar-o-feed-de-conteúdo)
+>* [2.7. US009 - O usuário deve ser capaz de visualizar as informações do produto](#27-us009---o-usuário-deve-ser-capaz-de-visualizar-as-informações-do-produto)
+>* [2.8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria](#28-us008---o-usuário-deve-ser-capaz-de-realizar-buscas-de-produtos-por-nome-ou-categoria)
+>* [2.9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho](#9-us006---o-usuário-deve-ser-capaz-de-adicionar-produtos-ao-carrinho)
+>* [2.10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho](#210-us011---o-usuário-deve-ser-capaz-de-alterar-as-quantidades-do-produto-no-carrinho)
+>* [2.11. US014 - O usuário deve ser capaz de excluir produtos do carrinho](#211-us014---o-usuário-deve-ser-capaz-de-excluir-produtos-do-carrinho)
+>* [2.12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho](#212-us015---usuário-como-cliente-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
+>* [2.13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone](#213-o-perfil-do-usuário-cadastrado-deve-armazenar-nome-data-de-nascimento-sexo-CPF-telefone)
+>* [2.14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos](#214-us012---o-usuário-como-cliente-deve-ser-capaz-de-consultar-os-seus-pedidos)
+>* [2.19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais](#219-us004---o-usuário-como-cliente-deve-ser-capaz-de-alterar-os-dados-cadastrais)
+>* [2.22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações](#222-o-sistema-deve-ser-capaz-de-armazenar-todos-os-produtos-com-suas-devidas-informações)
+>* [2.23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria](#223-us023---o-produto-deve-possuir-nome-especificação-preço-quantidade-em-estoque-e-categoria)
 
 # 1. Introdução
 
@@ -40,7 +39,7 @@
 
 Cada história de usuário está associada consequentemente a um requisito que foi elicitado via prática da observação participativa. As imagens são recorrentes às observações de dois sites "concorrentes" e que foram utilizados como base para nossa técnica de elicitação.
 
-## 1. US001 - Cadastro
+## 2.1. US001 - Cadastro
 
 O usuário acessa o site e clicou na opção de se registrar no site e teve as opções de se cadastrar utilizando e-mail. No perfil de usuário atribui-se um nome data de nascimento sexo CPF e telefone. O usuário aceita está de acordo com a política de privacidade.
 
@@ -50,7 +49,7 @@ O usuário acessa o site e clicou na opção de se registrar no site e teve as o
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 2. US002 - Login
+## 2.2. US002 - Login
 
 O usuário ao acessar o site clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
 
@@ -61,7 +60,7 @@ O usuário ao acessar o site clica na opção de fazer login como cliente com as
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
 
-## 3. US017 - O usuário deve ser capaz de visualizar o produto
+## 2.3. US017 - O usuário deve ser capaz de visualizar o produto
 
 O usuário pode visualizar os produtos do e-commerce após acessar o feed de conteúdo.
 
@@ -71,7 +70,7 @@ O usuário pode visualizar os produtos do e-commerce após acessar o feed de con
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 5. O usuário deve ser capaz de visualizar cada categoria separadamente
+## 2.5. O usuário deve ser capaz de visualizar cada categoria separadamente
 
  Há a possibilidade do usuário visualizar produtos através de categorias de interesse e na realização de buscas.
 
@@ -82,7 +81,7 @@ O usuário pode visualizar os produtos do e-commerce após acessar o feed de con
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo
+## 2.6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo
 
 Através de um botão de acesso que por todos os sites investigados utilizam da logo marca o usuário consegue acessar o feed de conteúdo.
 
@@ -96,7 +95,7 @@ Através de um botão de acesso que por todos os sites investigados utilizam da 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 7. US009 - O usuário deve ser capaz de visualizar as informações do produto
+## 2.7. US009 - O usuário deve ser capaz de visualizar as informações do produto
 
 O usuário consegue acessar as informações do produto clicando no mesmo após encontrá-lo via feed de conteúdo ou pesquisa.
 
@@ -106,7 +105,7 @@ O usuário consegue acessar as informações do produto clicando no mesmo após 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria
+## 2.8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria
 
 A partir de um campo de pesquisa o usuário consegue realizar buscas com palavras chaves assim relaciona um leque de produtos referentes as palavras digitadas.
 
@@ -116,7 +115,7 @@ A partir de um campo de pesquisa o usuário consegue realizar buscas com palavra
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho
+## 2.9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho
 
 A partir dos botões respecitivamente Comprar e Adicionar ao carrinho o usuário consegue adicionar os produtos que quer para o carrinho. Podendo continuar a compra no site não interrompendo sua navegação.
 
@@ -126,7 +125,7 @@ A partir dos botões respecitivamente Comprar e Adicionar ao carrinho o usuário
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho
+## 2.10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho
 
 É permitido que o usuário altere a quantidade dos produtos que foram inseridos no carrinho dentro mesmo do carrinho.
 
@@ -136,7 +135,7 @@ A partir dos botões respecitivamente Comprar e Adicionar ao carrinho o usuário
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 11. US014 - O usuário deve ser capaz de excluir produtos do carrinho
+## 2.11. US014 - O usuário deve ser capaz de excluir produtos do carrinho
 
 Torna possível que o usuário exclua produtos do carrinho adicionados por ele.
 
@@ -149,7 +148,7 @@ Torna possível que o usuário exclua produtos do carrinho adicionados por ele.
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
 
-## 12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho
+## 2.12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho
 
 Para a realização do pagamento o usuário deve estar logado assim se tornando um cliente.
 
@@ -161,7 +160,7 @@ Para a realização do pagamento o usuário deve estar logado assim se tornando 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone
+## 2.13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone
 
 O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de poder editá-los.
 
@@ -171,7 +170,7 @@ O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos
+## 2.14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos
 
 O usuário como cliente consegue acessar todos os pedidos já finalizados na plataforma.
 
@@ -181,7 +180,7 @@ O usuário como cliente consegue acessar todos os pedidos já finalizados na pla
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais
+## 2.19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais
 
 O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de poder editá-los.
 
@@ -191,7 +190,7 @@ O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de 
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações
+## 2.22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações
 
 O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pelo administrador. Podendo o mesmo fazer qualquer operação disponibilizada no produto. Assim deverá guardar todas as informações.
 
@@ -201,7 +200,7 @@ O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pel
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria
+## 2.23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria
 
 Os produtos cadastrados pelo administrador deve possuir os campos desejados.
 
