@@ -3,7 +3,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 05/04/2018 | 1.0 | Estruturando documento e inserindo richpicture | Guilherme Augusto |
-| 10/04/2018 | 2.0 | Corrigindo documento e adicionando mais richpictures específicos | Guilherme Augusto |
+| 10/04/2018 | 1.1 | Corrigindo documento e adicionando mais richpictures específicos | Guilherme Augusto |
 # Sumário
 
 >[1. Introdução](#1-introdução)
