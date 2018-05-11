@@ -32,4 +32,6 @@
 
 # 3. Diagrama de Classes
 
-![diagrama de classes](https://user-images.githubusercontent.com/26308278/38419904-7f45df88-3978-11e8-9a82-2fb1a2a15820.jpg)
+![diagrama de classes](https://i.imgur.com/HIMH6hy.png)
+
+[](https://i.imgur.com/HIMH6hy.png)
