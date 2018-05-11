@@ -19,7 +19,7 @@
 >* [2.10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho](#210-us011---o-usuário-deve-ser-capaz-de-alterar-as-quantidades-do-produto-no-carrinho)
 >* [2.11. US014 - O usuário deve ser capaz de excluir produtos do carrinho](#211-us014---o-usuário-deve-ser-capaz-de-excluir-produtos-do-carrinho)
 >* [2.12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho](#212-us015---usuário-como-cliente-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
->* [2.13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone](#213-o-perfil-do-usuário-cadastrado-deve-armazenar-nome-data-de-nascimento-sexo-CPF-telefone)
+>* [2.13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone](#213-o-perfil-do-usuário-cadastrado-deve-armazenar-nome-data-de-nascimento-sexo-cpf-telefone)
 >* [2.14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos](#214-us012---o-usuário-como-cliente-deve-ser-capaz-de-consultar-os-seus-pedidos)
 >* [2.19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais](#219-us004---o-usuário-como-cliente-deve-ser-capaz-de-alterar-os-dados-cadastrais)
 >* [2.22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações](#222-o-sistema-deve-ser-capaz-de-armazenar-todos-os-produtos-com-suas-devidas-informações)
