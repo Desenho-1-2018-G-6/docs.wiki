@@ -28,6 +28,8 @@
 
 * [Diagrama de Sequência](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Sequ%C3%AAncia)
 
+* [Diagramas de Atividades](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-atividade)
+
 # Gerenciamento de Requisitos
 
 ## Elicitação de Requisitos
