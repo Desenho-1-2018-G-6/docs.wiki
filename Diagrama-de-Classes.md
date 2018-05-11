@@ -33,6 +33,11 @@
 
 # 3. Diagrama de Classes
 
+## Versão 1
+
+![diagrama-1](https://user-images.githubusercontent.com/26308278/38419904-7f45df88-3978-11e8-9a82-2fb1a2a15820.jpg)
+
+## Versão 2
+
 ![diagrama de classes](https://i.imgur.com/HIMH6hy.png)
 
-[diagrama de classes](https://i.imgur.com/HIMH6hy.png)
