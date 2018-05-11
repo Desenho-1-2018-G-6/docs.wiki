@@ -24,6 +24,8 @@
 
 * [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Arquitetura)
 
+* [Padrões Aplicados](https://github.com/Desenho-1-2018-G-6/docs/wiki/Padr%C3%B5es-de-projeto)
+
 # Gerenciamento de Requisitos
 
 ## Elicitação de Requisitos
