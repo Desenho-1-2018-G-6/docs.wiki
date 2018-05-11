@@ -34,4 +34,4 @@
 
 ![diagrama de classes](https://i.imgur.com/HIMH6hy.png)
 
-[](https://i.imgur.com/HIMH6hy.png)
+[diagrama de classes](https://i.imgur.com/HIMH6hy.png)
