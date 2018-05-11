@@ -19,30 +19,30 @@
 >* [9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho](#9-us006---o-usuário-deve-ser-capaz-de-adicionar-produtos-ao-carrinho)
 >* [10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho](#10-us011---o-usuário-deve-ser-capaz-de-alterar-as-quantidades-do-produto-no-carrinho)
 >* [11. US014 - O usuário deve ser capaz de excluir produtos do carrinho](#11-us014---o-usuário-deve-ser-capaz-de-excluir-produtos-do-carrinho)
->* [12. US015 - O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho](#12-us015---usuário,-como-cliente,-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
->* [13. O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone](#13-o-perfil-do-usuário,-cadastrado,-deve-armazenar-Nome,-data-de-nascimento,-sexo,-CPF,-telefone)
->* [14. US012 - O usuário, como cliente, deve ser capaz de consultar os seus pedidos](#14-us012---o-usuário,-como-cliente,-deve-ser-capaz-de-consultar-os-seus-pedidos)
->* [19. US004 - O usuário, como cliente, deve ser capaz de alterar os dados cadastrais](#19-us004---o-usuário,-como-cliente,-deve-ser-capaz-de-alterar-os-dados-cadastrais)
+>* [12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho](#12-us015---usuário-como-cliente-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
+>* [13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone](#13-o-perfil-do-usuário-cadastrado-deve-armazenar-nome-data-de-nascimento-sexo-CPF-telefone)
+>* [14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos](#14-us012---o-usuário-como-cliente-deve-ser-capaz-de-consultar-os-seus-pedidos)
+>* [19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais](#19-us004---o-usuário-como-cliente-deve-ser-capaz-de-alterar-os-dados-cadastrais)
 >* [22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações](#22-o-sistema-deve-ser-capaz-de-armazenar-todos-os-produtos-com-suas-devidas-informações)
->* [23. US023 - O produto deve possuir nome, especificação, preço, quantidade em estoque e categoria](#23-us023---o-produto-deve-possuir-nome,-especificação,-preço,-quantidade-em-estoque-e-categoria)
+>* [23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria](#23-us023---o-produto-deve-possuir-nome-especificação-preço-quantidade-em-estoque-e-categoria)
 
 # 1. Introdução
 
 &emsp;&emsp; A técnica da observação participativa se baseia em uma análise e um estudo feito pelo Engenheiro de _Software_ para conseguir elicitar os requisitos com base na imersão em outras plataformas.
 
-&emsp;&emsp; Sabendo que _e-commerces_ já tem um padrão bem definido de requisitos e de funcionalidades já implementadas para auxiliar ao máximo o usuário. Assim, decidimos por utilizar desta técnica para identificar o máximo de requisitos possíveis utilizando-se de base outros sites.
+&emsp;&emsp; Sabendo que _e-commerces_ já tem um padrão bem definido de requisitos e de funcionalidades já implementadas para auxiliar ao máximo o usuário. Assim decidimos por utilizar desta técnica para identificar o máximo de requisitos possíveis utilizando-se de base outros sites.
 
-&emsp;&emsp; Deste modo, cada integrante do grupo ficou responsável por acessar plataformas que se assemelha com a ideia do nosso projeto para que pudesse entender mais o funcionamento do produto que entrará em fase de desenvolvimento.
+&emsp;&emsp; Deste modo cada integrante do grupo ficou responsável por acessar plataformas que se assemelha com a ideia do nosso projeto para que pudesse entender mais o funcionamento do produto que entrará em fase de desenvolvimento.
 
-&emsp;&emsp; Partindo da análise das funciondalidades, testadas por cada membro do grupo, disponibilizadas para um usuário comum e não para um usuário administrador conseguimos levantar requisitos suficientes para compor o nosso projeto. Todas as funcionalidades utilizadas foram analisadas e algumas repensadas para melhor se adequar ao nosso plano de negócio.
+&emsp;&emsp; Partindo da análise das funciondalidades testadas por cada membro do grupo disponibilizadas para um usuário comum e não para um usuário administrador conseguimos levantar requisitos suficientes para compor o nosso projeto. Todas as funcionalidades utilizadas foram analisadas e algumas repensadas para melhor se adequar ao nosso plano de negócio.
 
 # 2. Resultados da Observação Participativa
 
-Cada história de usuário está associada, consequentemente, a um requisito que foi elicitado via prática da observação participativa. As imagens são recorrentes às observações de dois sites "concorrentes" e que foram utilizados como base para nossa técnica de elicitação.
+Cada história de usuário está associada consequentemente a um requisito que foi elicitado via prática da observação participativa. As imagens são recorrentes às observações de dois sites "concorrentes" e que foram utilizados como base para nossa técnica de elicitação.
 
 ## 1. US001 - Cadastro
 
-O usuário acessa o site e clicou na opção de se registrar no site e teve as opções de se cadastrar utilizando e-mail. No perfil de usuário, atribui-se um nome, data de nascimento, sexo, CPF e telefone. O usuário aceita está de acordo com a política de privacidade.
+O usuário acessa o site e clicou na opção de se registrar no site e teve as opções de se cadastrar utilizando e-mail. No perfil de usuário atribui-se um nome data de nascimento sexo CPF e telefone. O usuário aceita está de acordo com a política de privacidade.
 
 ![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
 
@@ -52,7 +52,7 @@ O usuário acessa o site e clicou na opção de se registrar no site e teve as o
 
 ## 2. US002 - Login
 
-O usuário, ao acessar o site, clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
+O usuário ao acessar o site clica na opção de fazer login como cliente com as opções de entrar utilizando e-mail.
 
 ![login-chipart](https://user-images.githubusercontent.com/26297247/39894513-781cd19c-547d-11e8-843d-c686bfcd912a.png)
 
@@ -84,7 +84,7 @@ O usuário pode visualizar os produtos do e-commerce após acessar o feed de con
 
 ## 6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo
 
-Através de um botão de acesso, que por todos os sites investigados utilizam da logo marca, o usuário consegue acessar o feed de conteúdo.
+Através de um botão de acesso que por todos os sites investigados utilizam da logo marca o usuário consegue acessar o feed de conteúdo.
 
 ![screenshot from 2018-05-09 22-33-19](https://user-images.githubusercontent.com/26297247/39895152-9fa7a4ba-547f-11e8-9759-f0ccc12d28b6.png)
 
@@ -98,7 +98,7 @@ Através de um botão de acesso, que por todos os sites investigados utilizam da
 
 ## 7. US009 - O usuário deve ser capaz de visualizar as informações do produto
 
-O usuário consegue acessar as informações do produto, clicando no mesmo, após encontrá-lo via feed de conteúdo ou pesquisa.
+O usuário consegue acessar as informações do produto clicando no mesmo após encontrá-lo via feed de conteúdo ou pesquisa.
 
 ![screenshot from 2018-05-09 22-33-49](https://user-images.githubusercontent.com/26297247/39895290-0f09bf96-5480-11e8-895c-e52098783954.png)
 
@@ -108,7 +108,7 @@ O usuário consegue acessar as informações do produto, clicando no mesmo, apó
 
 ## 8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria
 
-A partir de um campo de pesquisa, o usuário consegue realizar buscas com palavras chaves, assim, relaciona um leque de produtos referentes as palavras digitadas.
+A partir de um campo de pesquisa o usuário consegue realizar buscas com palavras chaves assim relaciona um leque de produtos referentes as palavras digitadas.
 
 ![screenshot from 2018-05-09 22-34-35](https://user-images.githubusercontent.com/26297247/39895347-443d87d8-5480-11e8-949f-a205d6204ec3.png)
 
@@ -118,7 +118,7 @@ A partir de um campo de pesquisa, o usuário consegue realizar buscas com palavr
 
 ## 9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho
 
-A partir dos botões, respecitivamente, Comprar e Adicionar ao carrinho, o usuário consegue adicionar os produtos que quer para o carrinho. Podendo continuar a compra no site, não interrompendo sua navegação.
+A partir dos botões respecitivamente Comprar e Adicionar ao carrinho o usuário consegue adicionar os produtos que quer para o carrinho. Podendo continuar a compra no site não interrompendo sua navegação.
 
 ![screenshot from 2018-05-09 22-34-58](https://user-images.githubusercontent.com/26297247/39895529-04aebda2-5481-11e8-9407-7875494a5e24.png)
 
@@ -128,7 +128,7 @@ A partir dos botões, respecitivamente, Comprar e Adicionar ao carrinho, o usuá
 
 ## 10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho
 
-É permitido que o usuário altere a quantidade dos produtos que foram inseridos no carrinho, dentro mesmo do carrinho.
+É permitido que o usuário altere a quantidade dos produtos que foram inseridos no carrinho dentro mesmo do carrinho.
 
 ![screenshot from 2018-05-09 22-35-35](https://user-images.githubusercontent.com/26297247/39895703-93dc159c-5481-11e8-93ec-897bd40773bc.png)
 
@@ -138,7 +138,7 @@ A partir dos botões, respecitivamente, Comprar e Adicionar ao carrinho, o usuá
 
 ## 11. US014 - O usuário deve ser capaz de excluir produtos do carrinho
 
-Torna possível que o usuário exclua produtos do carrinho, adicionados por ele.
+Torna possível que o usuário exclua produtos do carrinho adicionados por ele.
 
 
 ![screenshot from 2018-05-09 22-35-35](https://user-images.githubusercontent.com/26297247/39895703-93dc159c-5481-11e8-93ec-897bd40773bc.png)
@@ -149,9 +149,9 @@ Torna possível que o usuário exclua produtos do carrinho, adicionados por ele.
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
 
-## 12. US015 - O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho
+## 12. US015 - O usuário como cliente deve ser capaz de realizar o pagamento do carrinho
 
-Para a realização do pagamento, o usuário deve estar logado, assim, se tornando um cliente.
+Para a realização do pagamento o usuário deve estar logado assim se tornando um cliente.
 
 ![screenshot from 2018-05-10 22-47-36](https://user-images.githubusercontent.com/26297247/39902398-2f4cf9ac-54a4-11e8-84d0-2485abca22aa.png)
 
@@ -161,9 +161,9 @@ Para a realização do pagamento, o usuário deve estar logado, assim, se tornan
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 13. O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone
+## 13. O perfil do usuário cadastrado deve armazenar nome data de nascimento sexo CPF telefone
 
-O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de poder editá-los.
+O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de poder editá-los.
 
 ![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
 
@@ -171,9 +171,9 @@ O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 14. US012 - O usuário, como cliente, deve ser capaz de consultar os seus pedidos
+## 14. US012 - O usuário como cliente deve ser capaz de consultar os seus pedidos
 
-O usuário, como cliente, consegue acessar todos os pedidos já finalizados na plataforma.
+O usuário como cliente consegue acessar todos os pedidos já finalizados na plataforma.
 
 ![screenshot from 2018-05-10 22-53-02](https://user-images.githubusercontent.com/26297247/39902547-efd3da38-54a4-11e8-8dc7-27142a7db96e.png)
 
@@ -181,9 +181,9 @@ O usuário, como cliente, consegue acessar todos os pedidos já finalizados na p
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 19. US004 - O usuário, como cliente, deve ser capaz de alterar os dados cadastrais
+## 19. US004 - O usuário como cliente deve ser capaz de alterar os dados cadastrais
 
-O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de poder editá-los.
+O usuário pode acessar o seu perfil com os seguintes dados cadastrais além de poder editá-los.
 
 ![cadastro-chipart](https://user-images.githubusercontent.com/26297247/39894240-918426cc-547c-11e8-8ba8-203040b5b350.png)
 
@@ -193,7 +193,7 @@ O usuário pode acessar o seu perfil com os seguintes dados cadastrais, além de
 
 ## 22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações
 
-O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pelo administrador. Podendo o mesmo, fazer qualquer operação disponibilizada no produto. Assim, deverá guardar todas as informações.
+O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pelo administrador. Podendo o mesmo fazer qualquer operação disponibilizada no produto. Assim deverá guardar todas as informações.
 
 ![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
 
@@ -201,9 +201,9 @@ O sistema deve ser capaz de armazenar em banco todos os produtos cadastrados pel
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/docs/wiki/Elicitacao-de-Requisitos-Observacao-Participativa#sum%C3%A1rio)
 
-## 23. US023 - O produto deve possuir nome, especificação, preço, quantidade em estoque e categoria
+## 23. US023 - O produto deve possuir nome especificação preço quantidade em estoque e categoria
 
-Os produtos cadastrados pelo administrador, deve possuir os campos desejados.
+Os produtos cadastrados pelo administrador deve possuir os campos desejados.
 
 ![produtos-chipart](https://user-images.githubusercontent.com/26297247/39894798-6b3ec06a-547e-11e8-99e6-fd334996a53e.png)
 
