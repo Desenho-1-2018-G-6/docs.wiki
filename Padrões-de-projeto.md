@@ -121,6 +121,6 @@ end
 
 Diagrama: 
 
-![Diagrama](https://i.imgur.com/xgWSijV.png)
+![Diagrama](https://i.imgur.com/VoS6qCa.png)
 
-[Diagrama](https://i.imgur.com/xgWSijV.png)
+[Diagrama](https://i.imgur.com/VoS6qCa.png)
