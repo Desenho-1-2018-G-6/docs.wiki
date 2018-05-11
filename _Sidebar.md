@@ -42,6 +42,10 @@
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 
+## Diagramas de Sequência e Atividades
+
+* [Diagrama de Sequência](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Sequ%C3%AAncia)
+
 ## Product Backlog
 
 * [User Stories](https://github.com/Desenho-1-2018-G-6/docs/wiki/User-Stories)
