@@ -2,7 +2,7 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 28/03/2018 | 1.0 | Adicionando documento relacionado aos diagramas de atividade | Guilherme Augusto |
+| 10/05/2018 | 1.0 | Adicionando documento relacionado aos diagramas de atividade | Guilherme Augusto |
 
 ***
 
