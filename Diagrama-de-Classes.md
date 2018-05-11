@@ -1,6 +1,7 @@
 |    Data    | Versão | Modificação | Autor |
 |:----------:|:------:|:--:|:---------------:|
 | 03/04/2018 | 1.0 | Inicializa o documento com a estrutura básica e completa | Guilherme Lacerda, Guilherme Augusto e Thalisson Melo |
+| 10/05/2018 | 1.1 | Altera diagrama de classes de acordo com os padrões aplicados | Lucas Malta e Thalisson Melo |
 
 # Sumário
 
