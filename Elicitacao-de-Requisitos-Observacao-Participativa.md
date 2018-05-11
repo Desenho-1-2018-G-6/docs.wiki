@@ -10,7 +10,21 @@
 
 >[2. Resultados da Observação Participativa](#2-resultados-da-observação-participativa)
 
->* [1. US001 - Cadastro](#1-us001---cadastro)
+>* [2. US002 - Login](#2-us002---login)
+>* [3. US017 - O usuário deve ser capaz de visualizar o produto](#3-us017---o-usuário-deve-ser-capaz-de-visualizar-o-produto)
+>* [5. O usuário deve ser capaz de visualizar cada categoria separadamente](#5-o-usuário-deve-ser-capaz-de-visualizar-cada-categoria-separadamente)
+>* [6. US003 - O usuário deve ser capaz de acessar o feed de conteúdo](#6-us003---o-usuário-deve-ser-capaz-de-acessar-o-feed-de-conteúdo)
+>* [7. US009 - O usuário deve ser capaz de visualizar as informações do produto](#7-us009---o-usuário-deve-ser-capaz-de-visualizar-as-informações-do-produto)
+>* [8. US008 - O usuário deve ser capaz de realizar buscas de produtos por nome ou categoria](#8-us008---o-usuário-deve-ser-capaz-de-realizar-buscas-de-produtos-por-nome-ou-categoria)
+>* [9. US006 - O usuário deve ser capaz de adicionar produtos ao carrinho](#9-us006---o-usuário-deve-ser-capaz-de-adicionar-produtos-ao-carrinho)
+>* [10. US011 - O usuário deve ser capaz de alterar as quantidades do produto no carrinho](#10-us011---o-usuário-deve-ser-capaz-de-alterar-as-quantidades-do-produto-no-carrinho)
+>* [11. US014 - O usuário deve ser capaz de excluir produtos do carrinho](#11-us014---o-usuário-deve-ser-capaz-de-excluir-produtos-do-carrinho)
+>* [12. US015 - O usuário, como cliente, deve ser capaz de realizar o pagamento do carrinho](#12-us015---usuário,-como-cliente,-deve-ser-capaz-de-realizar-o-pagamento-do-carrinho)
+>* [13. O perfil do usuário, cadastrado, deve armazenar Nome, data de nascimento, sexo, CPF, telefone](#13-o-perfil-do-usuário,-cadastrado,-deve-armazenar-Nome,-data-de-nascimento,-sexo,-CPF,-telefone)
+>* [14. US012 - O usuário, como cliente, deve ser capaz de consultar os seus pedidos](#14-us012---o-usuário,-como-cliente,-deve-ser-capaz-de-consultar-os-seus-pedidos)
+>* [19. US004 - O usuário, como cliente, deve ser capaz de alterar os dados cadastrais](#19-us004---o-usuário,-como-cliente,-deve-ser-capaz-de-alterar-os-dados-cadastrais)
+>* [22. O sistema deve ser capaz de armazenar todos os produtos com suas devidas informações](#22-o-sistema-deve-ser-capaz-de-armazenar-todos-os-produtos-com-suas-devidas-informações)
+>* [23. US023 - O produto deve possuir nome, especificação, preço, quantidade em estoque e categoria](#23-us023---o-produto-deve-possuir-nome,-especificação,-preço,-quantidade-em-estoque-e-categoria)
 
 # 1. Introdução
 
