@@ -144,8 +144,9 @@ A aplicação deste padrão permite que o usuário construa seus produtos de for
 
 ## 4 - Strategy
 
-Relacionado ao projeto, existe a ideia de que, ao cliente finalizar a compra dos produtos desejados, ele escolhe a forma de pagamento desejada, podendo, no contexto do ecommerce _Mamid_, ser pagamento por cartão de crédito ou pagamento pela plataforma do PagSeguro.
-O _Strategy_, no contexto abordado, permite de maneira simples, a variação dos algoritmos utilizados na resolução de um determinado problema, que, no caso, é em relação ao pagamento.
+Relacionado ao projeto, existe a ideia de que, ao cliente finalizar a compra dos produtos desejados, ele escolhe a forma de pagamento desejada, podendo, no contexto do ecommerce _Mamid_, ser pagamento por cartão de crédito ou pagamento pela plataforma do PagSeguro.   
+O _Strategy_, no contexto abordado, permite de maneira simples, a variação dos algoritmos utilizados na resolução de um determinado problema, que, no caso, é em relação ao pagamento.   
+A estratégia de ramificar os tipos de pagamento, criando classes para cada uma, diminui o acoplamento do sistema, pois ao realizar a herança entre cada estratégia, evita a composição entre a classe pagamento e a classe anteriormente citada no diagrama anteriormente criado, inerente a tipo de pagamento.
 
 ![captura de tela de 2018-05-14 08-47-43](https://user-images.githubusercontent.com/26308278/39995737-919d8df4-5753-11e8-83bc-57308a08fa05.png)
 
