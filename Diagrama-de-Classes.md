@@ -47,4 +47,4 @@
 
 ## Versão 4
 
-![diagrama ideal](https://user-images.githubusercontent.com/26308278/39995119-cdb0e734-5751-11e8-9705-e453144b7d8c.jpg)
+![diagrama ideal 1](https://user-images.githubusercontent.com/26308278/39996845-3c1ad54a-5757-11e8-86ca-48a40695e14c.jpg)
