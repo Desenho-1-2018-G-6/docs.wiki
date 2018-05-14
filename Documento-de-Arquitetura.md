@@ -1,6 +1,7 @@
 |    Data    | Versão | Modificação | Autor |
 |:----------:|:------:|:--:|:---------------:|
 | 03/04/2018 | 1.0 | Inicializa o documento com a estrutura básica e completa | Guilherme Lacerda e Ícaro Oliveira |
+| 13/04/2018 | 1.1 | Adiciona diagramas de sequência e de atividade | Guilherme Lacerda |
 ------------------------------------
 # Sumário
 
@@ -72,6 +73,8 @@
 
 ## 5.1 Visão Geral
 
+### 5.1.1 Diagrama de Pacotes
+
 &emsp;&emsp;O diagrama de pacotes do projeto é dividido da seguinte maneira:
 
 ![diagramadepacotes](https://user-images.githubusercontent.com/26297247/38399796-e874b962-3922-11e8-9b64-2f24b656d317.jpeg)
@@ -83,6 +86,28 @@
 &emsp;&emsp;3 – _Config_ : O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.
 
 &emsp;&emsp;4 – _Test_ : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a _MVC_(_Model – View – Controller_).
+
+### 5.1.2 Diagrama de Sequência
+
+&emsp;&emsp; O objetivo desse documento é apresentar e detalhar a sequência lógica esperada de comunicação entre objetos, entidades e atores na plataforma _Mamid_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a abordagem utilizada para desenvolver o _software_, além das consequências que a escolha de tal estratégia implicam.
+
+![Diagrama de Sequência](https://raw.githubusercontent.com/Desenho-1-2018-G-6/docs/master/Arquitetura/Diagrama_de_Classes/Diagrama-de-sequencia.png)
+
+### 5.1.3 Diagramas de Atividade
+
+&emsp;&emsp;A linguagem unificada de modelagem pode modelar vários subconjuntos de diagramas, incluindo diagramas de estrutura, de interação e de comportamento. No foco deste documento, os diagramas de atividade são um subconjunto do diagrama de comportamento, sendo considerados isomórficos. Junto com diagramas de caso de uso e de máquina de estados, eles descrevem as atividades de negócios e funcionalidades de sistemas de software. É necessário um conjunto de símbolos especiais, incluindo aqueles para dar partida, encerrar, fundir ou receber etapas no fluxo, para criar um diagrama de atividade. Os diagramas a serem mostrados a seguir serão abordados em relação aos principais fluxos do site Mamid, tratando somente os implementados.
+
+* Cadastro
+
+![Cadastro](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Arquitetura/Diagrama_de_Classes/Diagramas_de_Atividade/Cadastro.jpg?raw=true)
+
+* Login
+
+![Login](https://raw.githubusercontent.com/Desenho-1-2018-G-6/docs/master/Arquitetura/Diagrama_de_Classes/Diagramas_de_Atividade/Login.jpg)
+
+* Compra de Produtos
+
+![Compra de Produtos](https://raw.githubusercontent.com/Desenho-1-2018-G-6/docs/master/Arquitetura/Diagrama_de_Classes/Diagramas_de_Atividade/Compra%20de%20Produtos.jpg)
 
 ## 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
 
