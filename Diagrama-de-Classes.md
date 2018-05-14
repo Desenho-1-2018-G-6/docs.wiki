@@ -44,3 +44,7 @@
 ## Versão 3
 
 ![diagrama de classes v3](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Arquitetura/Diagrama_de_Classes/Diagrama-de-classes-v3.png?raw=true)
+
+## Versão 4
+
+![diagrama ideal](https://user-images.githubusercontent.com/26308278/39995119-cdb0e734-5751-11e8-9705-e453144b7d8c.jpg)
