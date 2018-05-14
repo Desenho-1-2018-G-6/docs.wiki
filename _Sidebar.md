@@ -26,7 +26,7 @@
 
 * [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes)
 
-* [Padrões Aplicados](https://github.com/Desenho-1-2018-G-6/docs/wiki/Padr%C3%B5es-de-projeto)
+* [Padrões Identificados](https://github.com/Desenho-1-2018-G-6/docs/wiki/Padr%C3%B5es-de-projeto)
 
 * [Diagrama de Sequência](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Sequ%C3%AAncia)
 
