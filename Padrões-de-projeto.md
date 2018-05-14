@@ -7,12 +7,33 @@
 | 14/05/2018 | 2.0 | Descrição dos padrões grasp identificados | Lucas Martins |
 ------------------------------------
 
+***
+
+# Sumário
+
+> [Padrões de Projeto GOF](#padrões-de-projeto-gof)
+> * [1. Decorator](#1-decorator)
+> * [2. State](#2-state)
+> * [3. Composite](#3-composite)
+> * [4. Strategy](#4-strategy)
+> [Padrões de Projeto GRASP](#padrões-de-projeto-grasp)
+> * [1. Criador](#1-criador)
+> * [2. Especialista da Informação](#2-especialista-da-informação)
+> * [3. Alta Coesão](#3-alta-coesão)
+> * [4. Baixo Acoplamento](#4-baixo-acoplamento)
+> * [5. Polimorfismo](#5-polimorfismo)
+> * [6. Invenção Pura](#6-invenção-pura)
+> * [7. Controlador](#7-controlador)
+
+***
+
 # Padrões de Projeto GOF
 
 Este documento tem como objetivo explicitar os padrões de projeto utilizados nesta aplicação
 nos níveis de modelagem e de implementação, bem como a motivação para o uso dos mesmos.
 
-## 1- Decorator
+## 1. Decorator
+
 O padrão de projeto decorator visa anexar responsabilidades adicionais a um objeto de modo dinâmico. Desse modo, um objeto
 pode ter novos atributos e/ou métodos sem a necessidade de deletá-lo/recriá-lo.
 
@@ -23,9 +44,9 @@ as motivações do dono da aplicação. Sendo assim, é necessário que, dinamic
 ![](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Arquitetura/Diagrama_de_Classes/decorator.png?raw=true)
 
 
-Dada as limitações do framework/linguagem, a aplicação do padrão decorator teve algumas mudanças para que o mesmo se adequa-se 
+Dada as limitações do framework/linguagem, a aplicação do padrão decorator teve algumas mudanças para que o mesmo se adequa-se
 ao ambiente. A primeira limitação se refere à maneira que o decorator injeta novas "subclasses" à classe principal. Como a herança
-do rails é limitada (Além de não se existir uma classe abstrata propriamente dita), tivemos que optar por utilizar um campo chamado 
+do rails é limitada (Além de não se existir uma classe abstrata propriamente dita), tivemos que optar por utilizar um campo chamado
 "user_type". Esse campo (String), contém os tipos de decorators que estão sendo adicionados. Na aplicação atual, só temos um tipo
  de decorator, o admin. Mas caso houvesse mais, poderiamos adicionar ao user_type: "admin manager seller", que o usuário obteria
  os métodos e atributos de manager e seller.
@@ -68,13 +89,13 @@ class UserDecorator < Draper::Decorator
 ```
 Esses 2 métodos são para usuários que foram decorados com a classe de Admin. Esses usuários podem utilizar os métodos show_sidebar e show_edit_buttons, que são métodos que liberam o uso de outras funcionalidades específicas para administrador, como adição/remoção de produtos.
 
-## 2 - State
+## 2. State
 
 O padrão de projeto State visa armazenar o estado de um objeto da aplicação para que este defina uma mudança no comportamento do objeto de acordo com seu o estado.
 
 Este padrão foi inserido na nossa aplicação no contexto do estado do carrinho, pois este tem um comportamento diferente se estiver cheio ou vazio, e futuramente terá o estado de em pagamento e de pagamento finalizado, cada um desses estados resulta em mostar para o usuário diferentes informações.
 
-Se não houver itens no carrinho a seguinte mensagem aparece: 
+Se não houver itens no carrinho a seguinte mensagem aparece:
 
 "Seu carrinho está vazio, por farvor, volte e adicione produtos."
 
@@ -122,17 +143,17 @@ end
 
 ```
 
-Diagrama: 
+Diagrama:
 
 ![Diagrama](https://i.imgur.com/VoS6qCa.png)
 
 [Diagrama](https://i.imgur.com/VoS6qCa.png)
 
-## 3 - Composite
+## 3. Composite
 
 No contexto abordado pelo projeto, muitas vezes um produto a ser adquirido pelo cliente é composto de outros produtos. Um exemplo disso é um computador, que pode ser montado utilizando diversas peças e componentes diferentes. Para representar isto na aplicação, utilizou-se o padrão de projeto GOF **_Composite_**.
 
-O _Compostite_ consiste em numa composição de objetos em uma árvore de estruturas, representando uma hierarquia de todo-parte, tratando assim um objeto como a composição de vários objetos de forma homogênea.
+O _Composite_ consiste em numa composição de objetos em uma árvore de estruturas, representando uma hierarquia de todo-parte, tratando assim um objeto como a composição de vários objetos de forma homogênea.
 
 O padrão, como se pode ver no diagrama abaixo, consiste em uma classe _Setup_, que serve como interface para o _Composite_. Ela permite que a classe _Category_ mantenha instâncias de objetos da classe _leaf_, classe _Product_ no caso, ou da própria classe _Category_.
 
@@ -140,9 +161,9 @@ O padrão, como se pode ver no diagrama abaixo, consiste em uma classe _Setup_, 
 
 [Diagrama](https://i.imgur.com/vVseioq.jpg)
 
-A aplicação deste padrão permite que o usuário construa seus produtos de forma personalizada, e compre o item mais adequado para suas necessidades. 
+A aplicação deste padrão permite que o usuário construa seus produtos de forma personalizada, e compre o item mais adequado para suas necessidades.
 
-## 4 - Strategy
+## 4. Strategy
 
 Relacionado ao projeto, existe a ideia de que, ao cliente finalizar a compra dos produtos desejados, ele escolhe a forma de pagamento desejada, podendo, no contexto do ecommerce _Mamid_, ser pagamento por cartão de crédito ou pagamento pela plataforma do PagSeguro.   
 O _Strategy_, no contexto abordado, permite de maneira simples, a variação dos algoritmos utilizados na resolução de um determinado problema, que, no caso, é em relação ao pagamento.   
@@ -173,14 +194,14 @@ Este padrão foi aplicado nas mesmas classes onde existe o padrão _Criador_.
 
 ## 3. Alta Coesão
 
-Alta coesão é um padrão que tenta manter os objetos adequadamente focados, gerenciáveis ​​e compreensíveis. 
+Alta coesão é um padrão que tenta manter os objetos adequadamente focados, gerenciáveis ​​e compreensíveis.
 Significa que as responsabilidades de um determinado elemento do sistema estão altamente relacionadas e focadas em um contexto específico. Isto evita a classes que possuem várias responsabilidades distintas, não relacionadas, o que resulta em um sistema difícil de compreender e com a manutenibilidade baixa.
 
 Todo o sistema foi desenvolvido visando a _Alta Coesão_, sempre delegando responsabilidades específicas e relacionadas para as classes, com o objetivo de prover uma maior manutenibilidade e tornar a compreensão do sistema mais fácil.
 
 ## 4. Baixo Acoplamento
 
-O acoplamento é uma medida de quão forte um elemento está conectado, tem conhecimento ou depende de outros elementos. 
+O acoplamento é uma medida de quão forte um elemento está conectado, tem conhecimento ou depende de outros elementos.
 O padrão _Baixo Acoplamento_ tem o objetivo de garantir uma menor dependência entre classes, maior potencial de reutilização de _software_, e permitir que mudanças em uma classe tenha menor impacto em outras.
 
 Assim como a _Alta Coesão_, o _Baixo Acoplamento_ foi sempre considerado durante a implementação do sistema, para garantir a manutenibilidade, diminuindo o custo de mudanças no sistema, e a reutilização de código.
@@ -199,4 +220,4 @@ Uma _Invenção Pura_ é uma classe artificial que não representa um conceito n
 
 O padrão _Controlador_ atribui a responsabilidade de lidar com os eventos do sistema para uma classe que representa a um cenário de caso de uso do sistema global.
 
-Uma aplicação muito famosa deste padrão é encontrada no Padrão Arquitetural MVC. Como o sistema em questão é baseado na arquitetura MVC, pode-se dizer que o projeto foi "usuário" do padrão _Controlador_. 
+Uma aplicação muito famosa deste padrão é encontrada no Padrão Arquitetural MVC. Como o sistema em questão é baseado na arquitetura MVC, pode-se dizer que o projeto foi "usuário" do padrão _Controlador_.
