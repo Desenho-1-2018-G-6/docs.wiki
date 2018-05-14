@@ -3,7 +3,7 @@
 | 09/05/2018 | 1.0 | Inicialização do documento | Lucas Malta |
 | 10/05/2018 | 1.1 | Inserção do State no documento | Thalisson Melo |
 | 14/05/2018 | 1.2 | Descrição do padrão composite | Lucas Martins |
-| 14/05/2018 | 1.2 | Descrição do padrão strategy | Lucas Martins |
+| 14/05/2018 | 1.2 | Descrição do padrão strategy | Guilherme Augusto |
 | 14/05/2018 | 1.2 | Descrição dos padrões grasp identificados | Lucas Martins |
 ------------------------------------
 
