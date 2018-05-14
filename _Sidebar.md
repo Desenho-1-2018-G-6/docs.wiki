@@ -56,8 +56,10 @@
     * [Diagrama geral](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSD.jpg?raw=true)
 
 * iStarSR
-    * [Usuário](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Usu%C3%A1rio.jpg?raw=true)
-    * [Cliente](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Cliente.jpg?raw=true)
+    * [Usuário v.1](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Usu%C3%A1rio.jpg?raw=true)
+    * [Usuário v.2](https://user-images.githubusercontent.com/26308278/39996507-1506c712-5756-11e8-8a1a-03e2c656bef8.jpg)
+    * [Cliente v.1](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Cliente.jpg?raw=true)
+    * [Cliente v.2](https://user-images.githubusercontent.com/26308278/39996503-13f331f8-5756-11e8-94f1-3298afeb7538.jpg)
     * [Administrador](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Administrador.jpg?raw=true)
     * [Sistema](https://github.com/Desenho-1-2018-G-6/docs/blob/master/Diagramas_iStar/iStarSR%20-%20Sistema.jpg?raw=true)
 
