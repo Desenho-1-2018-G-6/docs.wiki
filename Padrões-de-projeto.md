@@ -3,6 +3,8 @@
 | 09/05/2018 | 1.0 | Inicialização do documento | Lucas Malta |
 | 10/05/2018 | 1.1 | Inserção do State no documento | Thalisson Melo |
 | 14/05/2018 | 1.2 | Descrição do padrão composite | Lucas Martins |
+| 14/05/2018 | 1.2 | Descrição do padrão strategy | Lucas Martins |
+| 14/05/2018 | 1.2 | Descrição dos padrões grasp identificados | Lucas Martins |
 ------------------------------------
 
 # Padrões de Projeto GOF
@@ -155,10 +157,10 @@ Este padrão é aplicado quando uma classe é responsável por criar instâncias
 
 Em geral, uma classe B deve ser responsável por criar instâncias de classe A se uma, ou preferencialmente mais, das seguintes afirmações se aplicam:
 
-    Instâncias de B contêm ou agregam instâncias de A;
-    Instâncias de B gravam instâncias de A;
-    Instâncias de B utilizam de perto instâncias de A;
-    Instâncias de B têm as informações de inicialização das instâncias de A e passam isso na criação.
+* Instâncias de B contêm ou agregam instâncias de A;
+* Instâncias de B gravam instâncias de A;
+* Instâncias de B utilizam de perto instâncias de A;
+* Instâncias de B têm as informações de inicialização das instâncias de A e passam isso na criação.
 
 Este padrão é aplicado em várias partes do sistema. Um exemplo de aplicação é na relação entre _Product_ e _Setup_.
 
