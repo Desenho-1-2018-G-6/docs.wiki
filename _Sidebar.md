@@ -20,9 +20,11 @@
 
 # Arquitetura
 
-* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes)
-
 * [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/docs/wiki/Documento-de-Arquitetura)
+
+## Diagramas e Padrões
+
+* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/docs/wiki/Diagrama-de-Classes)
 
 * [Padrões Aplicados](https://github.com/Desenho-1-2018-G-6/docs/wiki/Padr%C3%B5es-de-projeto)
 
@@ -48,10 +50,6 @@
 
 * [Especificação de Casos de Uso](https://github.com/Desenho-1-2018-G-6/docs/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 
-## Product Backlog
-
-* [User Stories](https://github.com/Desenho-1-2018-G-6/docs/wiki/User-Stories)
-
 ## Modelagem Estrela
 
 * iStarSD
@@ -74,6 +72,10 @@
 # Léxicos
 
 * [Léxico do Projeto](https://github.com/Desenho-1-2018-G-6/docs/wiki/L%C3%A9xicos)
+
+## Product Backlog
+
+* [User Stories](https://github.com/Desenho-1-2018-G-6/docs/wiki/User-Stories)
 
 # Sprints
 
