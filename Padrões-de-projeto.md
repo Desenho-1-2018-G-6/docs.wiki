@@ -2,6 +2,7 @@
 |:----------:|:------:|:--:|:---------------:|
 | 09/05/2018 | 1.0 | Inicialização do documento | Lucas Malta |
 | 10/05/2018 | 1.1 | Inserção do State no documento | Thalisson Melo |
+| 14/05/2018 | 1.2 | Descrição do padrão composite | Lucas Martins |
 ------------------------------------
 
 # Padrões de projeto
@@ -124,3 +125,17 @@ Diagrama:
 ![Diagrama](https://i.imgur.com/VoS6qCa.png)
 
 [Diagrama](https://i.imgur.com/VoS6qCa.png)
+
+## 3 - Composite
+
+No contexto abordado pelo projeto, muitas vezes um produto a ser adquirido pelo cliente é composto de outros produtos. Um exemplo disso é um computador, que pode ser montado utilizando diversas peças e componentes diferentes. Para representar isto na aplicação, utilizou-se o padrão de projeto GOF **_Composite_**.
+
+O _Compostite_ consiste em numa composição de objetos em uma árvore de estruturas, representando uma hierarquia de todo-parte, tratando assim um objeto como a composição de vários objetos de forma homogênea.
+
+O padrão, como se pode ver no diagrama abaixo, consiste em uma classe _Setup_, que serve como interface para o _Composite_. Ela permite que a classe _Category_ mantenha instâncias de objetos da classe _leaf_, classe _Product_ no caso, ou da própria classe _Category_.
+
+![Composite](https://i.imgur.com/vVseioq.jpg)
+
+[Diagrama](https://i.imgur.com/vVseioq.jpg)
+
+A aplicação deste padrão permite que o usuário construa seus produtos de forma personalizada, e compre o item mais adequado para suas necessidades. 
