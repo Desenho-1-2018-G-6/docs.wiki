@@ -5,7 +5,7 @@
 | 14/05/2018 | 1.2 | Descrição do padrão composite | Lucas Martins |
 ------------------------------------
 
-# Padrões de projeto
+# Padrões de Projeto GOF
 
 Este documento tem como objetivo explicitar os padrões de projeto utilizados nesta aplicação
 nos níveis de modelagem e de implementação, bem como a motivação para o uso dos mesmos.
@@ -139,3 +139,61 @@ O padrão, como se pode ver no diagrama abaixo, consiste em uma classe _Setup_, 
 [Diagrama](https://i.imgur.com/vVseioq.jpg)
 
 A aplicação deste padrão permite que o usuário construa seus produtos de forma personalizada, e compre o item mais adequado para suas necessidades. 
+
+## 4 - Strategy
+
+Relacionado ao projeto, existe a ideia de que, ao cliente finalizar a compra dos produtos desejados, ele escolhe a forma de pagamento desejada, podendo, no contexto do ecommerce _Mamid_, ser pagamento por cartão de crédito ou pagamento pela plataforma do PagSeguro.
+O _Strategy_, no contexto abordado, permite de maneira simples, a variação dos algoritmos utilizados na resolução de um determinado problema, que, no caso, é em relação ao pagamento.
+
+![captura de tela de 2018-05-14 08-47-43](https://user-images.githubusercontent.com/26308278/39995737-919d8df4-5753-11e8-83bc-57308a08fa05.png)
+
+# Padrões de Projeto GRASP
+
+## 1. Criador
+
+Este padrão é aplicado quando uma classe é responsável por criar instâncias de outra classe.
+
+Em geral, uma classe B deve ser responsável por criar instâncias de classe A se uma, ou preferencialmente mais, das seguintes afirmações se aplicam:
+
+    Instâncias de B contêm ou agregam instâncias de A;
+    Instâncias de B gravam instâncias de A;
+    Instâncias de B utilizam de perto instâncias de A;
+    Instâncias de B têm as informações de inicialização das instâncias de A e passam isso na criação.
+
+Este padrão é aplicado em várias partes do sistema. Um exemplo de aplicação é na relação entre _Product_ e _Setup_.
+
+## 2. Especialista da Informação
+
+Especialista na Informação é uma abordagem genérica que visa atribuir a responsabilidade de fazer ou conhecer algo ao "especialista", ou seja, à classe que possui a informação necessária para cumprir tal responsabilidade.
+
+Este padrão foi aplicado nas mesmas classes onde existe o padrão _Criador_.
+
+## 3. Alta Coesão
+
+Alta coesão é um padrão que tenta manter os objetos adequadamente focados, gerenciáveis ​​e compreensíveis. 
+Significa que as responsabilidades de um determinado elemento do sistema estão altamente relacionadas e focadas em um contexto específico. Isto evita a classes que possuem várias responsabilidades distintas, não relacionadas, o que resulta em um sistema difícil de compreender e com a manutenibilidade baixa.
+
+Todo o sistema foi desenvolvido visando a _Alta Coesão_, sempre delegando responsabilidades específicas e relacionadas para as classes, com o objetivo de prover uma maior manutenibilidade e tornar a compreensão do sistema mais fácil.
+
+## 4. Baixo Acoplamento
+
+O acoplamento é uma medida de quão forte um elemento está conectado, tem conhecimento ou depende de outros elementos. 
+O padrão _Baixo Acoplamento_ tem o objetivo de garantir uma menor dependência entre classes, maior potencial de reutilização de _software_, e permitir que mudanças em uma classe tenha menor impacto em outras.
+
+Assim como a _Alta Coesão_, o _Baixo Acoplamento_ foi sempre considerado durante a implementação do sistema, para garantir a manutenibilidade, diminuindo o custo de mudanças no sistema, e a reutilização de código.
+
+## 5. Polimorfismo
+
+O _Polimorfismo_ consiste em definir a variação dos comportamentos com base em superclasses para o qual essa variação ocorre. Em outras palavras, este padrão é aplicado quando subclasses de uma superclasse são capazes de invocar métodos, que comportam-se de maneira diferente para cada classe derivada. Este padrão fornece mais flexibilidade ao sistema, pois permite que objetos do mesmo "tipo" adquiram comportamentos diferentes.
+
+O _Polimorfismo_ é a base para quase todos os Padrões de Projeto GOF, e pode ser encontrado em muitas partes do Mamid.
+
+## 6. Invenção Pura
+
+Uma _Invenção Pura_ é uma classe artificial que não representa um conceito no domínio do problema, especialmente feito para conseguir baixo acoplamento, alta coesão e o potencial de reutilização.
+
+## 7. Controlador
+
+O padrão _Controlador_ atribui a responsabilidade de lidar com os eventos do sistema para uma classe que representa a um cenário de caso de uso do sistema global.
+
+Uma aplicação muito famosa deste padrão é encontrada no Padrão Arquitetural MVC. Como o sistema em questão é baseado na arquitetura MVC, pode-se dizer que o projeto foi "usuário" do padrão _Controlador_. 
